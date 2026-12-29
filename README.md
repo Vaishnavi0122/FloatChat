@@ -477,8 +477,8 @@ Potential future improvements include:
 | 2      | Srinidhi          | 23EG107F31  |
 | 3      | Karthik           | 23EG107F51  |
 
-**Faculty Guide:** Mrs. P. Roja Rani
-
+**Faculty Guide:** Mrs. P. Roja Rani, Assistant Professor  
+**Department:** Artificial Intelligence and Machine Learning (AIML)  
 **Institution:** Anurag University
 
 ---
