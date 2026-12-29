@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071e32">
+  <meta name="description" content="Explore real Argo ocean profile observations using FloatChat.">
+  <title>FloatChat — Ocean data, in context</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="/" aria-label="FloatChat home"><span class="brand-mark">F<span>·</span></span><span>FloatChat<small>OCEAN DATA STUDIO</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="/dashboard" data-page="dashboard"><span>◫</span> Overview</a>
+        <a href="/ask" data-page="ask"><span>✳</span> Ask FloatChat <i>AI</i></a>
+        <a href="/map" data-page="map"><span>⌖</span> Ocean map</a>
+        <a href="/floats" data-page="floats"><span>◉</span> Float explorer</a>
+        <a href="/explorer" data-page="explorer"><span>▤</span> Data explorer</a>
+        <a href="/analytics" data-page="analytics"><span>⌁</span> Analytics</a>
+        <a href="/alerts" data-page="alerts"><span>♧</span> Observation flags</a>
+        <a href="/safety" data-page="safety"><span>⌂</span> Ocean safety view</a>
+      </nav>
+      <div class="side-label secondary-label">FORECASTS & OFFICIAL INFO</div>
+      <nav aria-label="Forecasts and official information">
+        <a href="/currents" data-page="currents"><span>↗</span> Ocean currents</a>
+        <a href="/waves" data-page="waves"><span>≈</span> Wave forecast</a>
+        <a href="/comparison" data-page="comparison"><span>⇄</span> Forecast comparison</a>
+        <a href="/predictions" data-page="predictions"><span>◇</span> ML predictions</a>
+        <a href="/sources" data-page="sources"><span>↗</span> Data sources</a>
+      </nav>
+      <div class="side-label secondary-label">LEARN & ORGANIZE</div>
+      <nav>
+        <a href="/saved" data-page="saved"><span>☆</span> Saved queries</a>
+        <a href="/learn" data-page="learn"><span>◈</span> Ocean basics</a>
+        <a href="/about" data-page="about"><span>⌘</span> About project</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="demo-status"><span class="pulse"></span><div><b>Argo snapshot</b><small>Observed profile records</small></div></div>
+      <div class="profile"><div class="avatar">DS</div><div><b>Research workspace</b><small>Academic edition</small></div><span class="dots">···</span></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button><div class="breadcrumb">Ocean data studio <span>/</span> <b id="crumb">Overview</b></div><div class="top-actions"><span class="dataset-pill"><span></span> ARGO · SEP 2026</span><span class="tag blue top-account-usage" id="authUsage">Checking access…</span><button class="btn btn-small" id="accountAction">Log in</button></div></header>
+      <section id="page" class="page" aria-live="polite"></section>
+      <footer class="app-footer"><span>FloatChat <b>·</b> Academic demonstration</span><span>Argo: dated observations · forecasts: on-demand model output · not an operational safety service</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js?v=forecast-upgrade-3" defer></script>
+</body>
+</html>

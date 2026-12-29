@@ -1,0 +1,9 @@
+# Optional real current and wave retrieval through the official Copernicus Marine Toolbox.
+copernicusmarine>=2.5,<3
+xarray>=2024.1
+netCDF4>=1.6
+
+# Optional, reproducible academic ML experiments and evaluation plots
+scikit-learn>=1.5,<2
+matplotlib>=3.8,<4
+joblib>=1.3,<2

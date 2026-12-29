@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+
+data/floatchat_auth.sqlite3*
+data/ml/raw/
+data/ml/*.csv.gz
+models/ml/
+data/observations.csv

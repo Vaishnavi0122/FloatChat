@@ -1,0 +1,643 @@
+float_id,region,latitude,longitude,deployment_date,last_observation,max_depth,status,measurements
+1901614,Pacific Ocean,16.3321,-156.2768,,2026-09-22,1974.28,Observed in snapshot,Oxygen; Salinity; Temperature
+1901615,Pacific Ocean,9.2728,-154.2584,,2026-09-25,1955.77,Observed in snapshot,Oxygen; Salinity; Temperature
+1902370,Pacific Ocean,5.2357,169.84732,,2026-09-24,1988.84,Observed in snapshot,Oxygen; Salinity; Temperature
+1902374,Pacific Ocean,52.6962,-153.76009,,2026-09-24,1978.87,Observed in snapshot,Oxygen; Salinity; Temperature
+1902384,Atlantic Ocean,17.257,-37.3687,,2026-09-20,989.43,Observed in snapshot,Oxygen; Salinity; Temperature
+1902385,Atlantic Ocean,26.8498,-60.2489,,2026-09-25,982.5,Observed in snapshot,Oxygen; Salinity; Temperature
+1902453,Indian Ocean,-4.7157,70.5011,,2026-09-20,999.67,Observed in snapshot,Oxygen; Salinity; Temperature
+1902456,Indian Ocean,-23.8043,57.4705,,2026-09-24,989.36,Observed in snapshot,Oxygen; Salinity; Temperature
+1902457,Arabian Sea,5.649,70.9769,,2026-09-21,993.95,Observed in snapshot,Oxygen; Salinity; Temperature
+1902467,Pacific Ocean,40.612,149.011,,2026-09-25,1500.77,Observed in snapshot,Oxygen; Salinity; Temperature
+1902490,Atlantic Ocean,-32.1584,-24.2722,,2026-09-20,1979.79,Observed in snapshot,Oxygen; Salinity; Temperature
+1902491,Indian Ocean,-59.6141,59.5951,,2026-09-20,1975.21,Observed in snapshot,Oxygen; Salinity; Temperature
+1902492,Atlantic Ocean,-2.0707,5.4183,,2026-09-24,1978.35,Observed in snapshot,Oxygen; Salinity; Temperature
+1902493,Atlantic Ocean,-29.3498,-19.5297,,2026-09-23,1982.77,Observed in snapshot,Temperature
+1902494,Indian Ocean,-51.7503,52.3116,,2026-09-23,991.27,Observed in snapshot,Oxygen; Salinity; Temperature
+1902495,Atlantic Ocean,-18.5577,0.025,,2026-09-25,980.88,Observed in snapshot,Oxygen; Salinity; Temperature
+1902496,Atlantic Ocean,-15.2948,-0.1522,,2026-09-23,995.9,Observed in snapshot,Oxygen; Salinity; Temperature
+1902497,Atlantic Ocean,-10.7355,-4.4213,,2026-09-21,987.54,Observed in snapshot,Oxygen; Salinity; Temperature
+1902501,Pacific Ocean,-4.8529,-100.4579,,2026-09-24,1950.11,Observed in snapshot,Oxygen; Salinity; Temperature
+1902594,Bay of Bengal,8.918803166666667,87.03574533333334,,2026-09-23,1962.84,Observed in snapshot,Oxygen; Salinity; Temperature
+1902601,Atlantic Ocean,11.752344833333332,-22.138196833333335,,2026-09-26,1020.1,Observed in snapshot,Oxygen; Salinity; Temperature
+1902602,Atlantic Ocean,65.01581666666667,-3.391261666666667,,2026-09-26,1943.99,Observed in snapshot,Oxygen; Salinity; Temperature
+1902604,Arctic Ocean,75.04846666666667,13.158486666666667,,2026-09-22,1937.45,Observed in snapshot,Oxygen; Salinity; Temperature
+1902621,Atlantic Ocean,56.70906166666666,-32.962585,,2026-09-20,2634.82,Observed in snapshot,Oxygen; Salinity; Temperature
+1902627,Atlantic Ocean,-28.68883,-32.44332,,2026-09-26,1992.02,Observed in snapshot,Oxygen; Salinity; Temperature
+1902628,Atlantic Ocean,-51.62406,-27.47493,,2026-09-23,1982.01,Observed in snapshot,Oxygen; Salinity; Temperature
+1902643,Pacific Ocean,-53.9305,163.3621,,2026-09-24,1677.39,Observed in snapshot,Oxygen; Salinity; Temperature
+1902644,Atlantic Ocean,-17.0134,-77.031,,2026-09-21,1980.09,Observed in snapshot,Oxygen; Salinity; Temperature
+1902646,Pacific Ocean,31.5806,167.8634,,2026-09-26,1976.25,Observed in snapshot,Oxygen; Salinity; Temperature
+1902647,Pacific Ocean,-46.6957,-136.3228,,2026-09-22,1973.18,Observed in snapshot,Oxygen; Salinity; Temperature
+1902650,Indian Ocean,-54.0713,113.9588,,2026-09-21,1580.24,Observed in snapshot,Oxygen; Salinity; Temperature
+1902652,Pacific Ocean,10.7346,-118.8705,,2026-09-25,1977.69,Observed in snapshot,Oxygen; Salinity; Temperature
+1902656,Indian Ocean,-24.088493333333332,65.06051333333333,,2026-09-26,1989.32,Observed in snapshot,Oxygen; Salinity; Temperature
+1902660,Arabian Sea,23.5663655,62.16672816666666,,2026-09-26,1970.38,Observed in snapshot,Salinity; Temperature
+1902663,Atlantic Ocean,35.692845,-67.60409,,2026-09-26,3916.85,Observed in snapshot,Oxygen; Salinity; Temperature
+1902666,Pacific Ocean,52.81749,-164.14984,,2026-09-23,1974.53,Observed in snapshot,Oxygen; Salinity; Temperature
+1902685,Pacific Ocean,18.867171499999998,-157.1991835,,2026-09-24,1026.7,Observed in snapshot,Oxygen; Salinity; Temperature
+1902688,Pacific Ocean,-9.135721666666667,-80.193715,,2026-09-24,1996.23,Observed in snapshot,Salinity; Temperature
+1902689,Pacific Ocean,-7.045125,-81.87071166666666,,2026-09-25,1941.36,Observed in snapshot,Salinity; Temperature
+1902690,Atlantic Ocean,-14.794381666666666,-79.32311333333334,,2026-09-23,1986.06,Observed in snapshot,Salinity; Temperature
+1902691,Atlantic Ocean,-15.413106666666666,-76.38331666666667,,2026-09-26,2010.99,Observed in snapshot,Salinity; Temperature
+1902695,Atlantic Ocean,61.636573500000004,-59.9943945,,2026-09-24,995.97,Observed in snapshot,Oxygen; Salinity; Temperature
+1902703,Atlantic Ocean,-29.53518,-37.87348,,2026-09-26,1982.56,Observed in snapshot,Oxygen; Salinity; Temperature
+1902709,Pacific Ocean,-27.80862,-176.0614,,2026-09-21,1495.71,Observed in snapshot,Oxygen; Salinity; Temperature
+1902712,Pacific Ocean,8.58507,-94.31098,,2026-09-24,1986.8,Observed in snapshot,Oxygen; Salinity; Temperature
+1902714,Atlantic Ocean,-1.148135,-0.7129816666666666,,2026-09-22,1987.33,Observed in snapshot,Oxygen; Salinity; Temperature
+1902718,Pacific Ocean,-43.7774,-155.4302,,2026-09-23,1977.52,Observed in snapshot,Oxygen; Salinity; Temperature
+1902719,Pacific Ocean,-45.0126,-164.2085,,2026-09-26,987.62,Observed in snapshot,Oxygen; Salinity; Temperature
+1902744,Pacific Ocean,7.9866,173.5135,,2026-09-23,1978.24,Observed in snapshot,Oxygen; Salinity; Temperature
+1902745,Indian Ocean,-29.5175,54.7561,,2026-09-21,1976.5,Observed in snapshot,Oxygen; Salinity; Temperature
+1902746,Indian Ocean,-50.1313,112.3001,,2026-09-23,1972.5,Observed in snapshot,Oxygen; Salinity; Temperature
+1902748,Pacific Ocean,34.014,153.1741,,2026-09-20,1579.37,Observed in snapshot,Oxygen; Salinity; Temperature
+1902749,Pacific Ocean,32.8436,-140.9858,,2026-09-26,1384.9,Observed in snapshot,Oxygen; Salinity; Temperature
+1902750,Pacific Ocean,-28.1345,-134.8783,,2026-09-26,1484.24,Observed in snapshot,Salinity; Temperature
+1902751,Pacific Ocean,-21.5624,-141.369,,2026-09-20,1681.79,Observed in snapshot,Salinity; Temperature
+1902752,Pacific Ocean,-16.0124,-154.804,,2026-09-26,1682.95,Observed in snapshot,Salinity; Temperature
+1902783,Atlantic Ocean,42.34216333333333,6.8467666666666664,,2026-09-24,1976.97,Observed in snapshot,Oxygen; Salinity; Temperature
+1902784,Atlantic Ocean,-37.11579833333333,12.591543333333334,,2026-09-24,2000.03,Observed in snapshot,Salinity; Temperature
+1902800,Atlantic Ocean,16.7004,-66.0183,,2026-09-22,1386.23,Observed in snapshot,Salinity; Temperature
+1902830,Pacific Ocean,18.9882,179.8537,,2026-09-23,1435.54,Observed in snapshot,Salinity; Temperature
+1902847,Atlantic Ocean,45.530595,-15.818205,,2026-09-20,3921.63,Observed in snapshot,Salinity; Temperature
+1902848,Atlantic Ocean,51.42516166666667,-19.97387833333333,,2026-09-23,3662.64,Observed in snapshot,Oxygen; Salinity; Temperature
+1902851,Atlantic Ocean,38.278776666666666,16.777898333333333,,2026-09-24,953.56,Observed in snapshot,Oxygen; Salinity; Temperature
+1902852,Southern Ocean,-64.622705,141.47226666666666,,2026-09-26,3353.73,Observed in snapshot,Oxygen; Salinity; Temperature
+1902861,Pacific Ocean,42.825,165.844,,2026-09-24,1991.7,Observed in snapshot,Oxygen; Salinity; Temperature
+1902884,Atlantic Ocean,48.9916,-11.7937,,2026-09-20,986.94,Observed in snapshot,Oxygen; Salinity; Temperature
+1902899,Arctic Ocean,71.990174,11.127611666666667,,2026-09-25,1982.88,Observed in snapshot,Oxygen; Salinity; Temperature
+1902900,Arctic Ocean,70.131462,3.1484183333333333,,2026-09-21,1985.54,Observed in snapshot,Oxygen; Salinity; Temperature
+2901918,Atlantic Ocean,-56.813829166666665,-39.643399,,2026-09-25,1824.66,Observed in snapshot,Oxygen; Salinity; Temperature
+2901932,Arctic Ocean,66.259879,-34.845497,,2026-09-26,174.19,Observed in snapshot,Salinity; Temperature
+2901936,Pacific Ocean,-59.99493883333333,-166.75136899999998,,2026-09-26,1670.46,Observed in snapshot,Salinity; Temperature
+2901983,Atlantic Ocean,-31.826245499999995,9.432629333333333,,2026-09-26,981.03,Observed in snapshot,Salinity; Temperature
+2901984,Atlantic Ocean,49.081540833333335,-46.3901245,,2026-09-25,1784.24,Observed in snapshot,Salinity; Temperature
+2902296,Southern Ocean,-90.0,0.0,,2026-09-20,1962.1,Observed in snapshot,Salinity; Temperature
+2902764,Indian Ocean,2.653,76.99,,2026-09-20,1961.3,Observed in snapshot,Oxygen; Salinity; Temperature
+2902828,Pacific Ocean,46.702116,168.88720616666666,,2026-09-26,984.83,Observed in snapshot,Oxygen; Salinity; Temperature
+2902829,Atlantic Ocean,-52.907,-14.781,,2026-09-26,1944.92,Observed in snapshot,Oxygen; Salinity; Temperature
+2902835,Atlantic Ocean,-39.361,-37.433,,2026-09-26,1977.21,Observed in snapshot,Oxygen; Salinity; Temperature
+2902913,Pacific Ocean,17.606908333333333,148.06003833333332,,2026-09-25,969.42,Observed in snapshot,Oxygen; Salinity; Temperature
+2902933,Indian Ocean,3.97415,139.40534,,2026-09-26,1031.58,Observed in snapshot,Oxygen; Salinity; Temperature
+2902934,Indian Ocean,4.164306666666667,133.68150166666666,,2026-09-25,1008.72,Observed in snapshot,Oxygen; Salinity; Temperature
+2902936,Arabian Sea,13.8397155,63.674506,,2026-09-26,1018.16,Observed in snapshot,Oxygen; Salinity; Temperature
+2903020,Arctic Ocean,74.46254466666666,-13.2510675,,2026-09-26,888.73,Observed in snapshot,Salinity; Temperature
+2903021,Arctic Ocean,76.2151085,0.6374925,,2026-09-26,887.69,Observed in snapshot,Salinity; Temperature
+2903441,Pacific Ocean,-39.13,-86.348,,2026-09-21,997.27,Observed in snapshot,Oxygen; Salinity; Temperature
+2903442,Atlantic Ocean,-37.9684,-78.7709,,2026-09-21,997.54,Observed in snapshot,Oxygen; Salinity; Temperature
+2903457,Pacific Ocean,-41.9476,-143.3934,,2026-09-24,1975.33,Observed in snapshot,Oxygen; Salinity; Temperature
+2903458,Pacific Ocean,-37.953,155.684,,2026-09-24,1581.02,Observed in snapshot,Oxygen; Salinity; Temperature
+2903461,Pacific Ocean,-2.2221,-132.0747,,2026-09-25,1929.28,Observed in snapshot,Oxygen; Salinity; Temperature
+2903462,Pacific Ocean,1.8418,-88.7139,,2026-09-22,1927.53,Observed in snapshot,Oxygen; Salinity; Temperature
+2903463,Pacific Ocean,2.7376,-114.1179,,2026-09-22,1978.76,Observed in snapshot,Oxygen; Salinity; Temperature
+2903464,Indian Ocean,0.1049,84.569,,2026-09-26,1929.25,Observed in snapshot,Oxygen; Salinity; Temperature
+2903465,Indian Ocean,-4.6988,88.7502,,2026-09-24,1979.63,Observed in snapshot,Oxygen; Salinity; Temperature
+2903467,Indian Ocean,-8.1254,86.3875,,2026-09-23,1929.86,Observed in snapshot,Oxygen; Salinity; Temperature
+2903468,Indian Ocean,-21.9789,88.0504,,2026-09-23,1977.69,Observed in snapshot,Oxygen; Salinity; Temperature
+2903469,Atlantic Ocean,-38.544,-6.0057,,2026-09-21,1483.18,Observed in snapshot,Oxygen; Salinity; Temperature
+2903470,Indian Ocean,-47.2447,33.9849,,2026-09-26,1678.35,Observed in snapshot,Oxygen; Salinity; Temperature
+2903472,Indian Ocean,-35.4391,36.3602,,2026-09-25,1581.73,Observed in snapshot,Oxygen; Salinity; Temperature
+2903473,Indian Ocean,-43.2045,27.2186,,2026-09-24,1581.11,Observed in snapshot,Oxygen; Salinity; Temperature
+2903762,Pacific Ocean,48.551,167.809,,2026-09-24,1972.75,Observed in snapshot,Oxygen; Salinity; Temperature
+2903787,Pacific Ocean,-53.31032883333334,157.05193749999998,,2026-09-24,993.58,Observed in snapshot,Oxygen; Salinity; Temperature
+2903792,Pacific Ocean,8.038978333333333,-91.40454333333334,,2026-09-21,1985.06,Observed in snapshot,Oxygen; Salinity; Temperature
+2903795,Atlantic Ocean,38.505046666666665,0.6383433333333334,,2026-09-26,824.07,Observed in snapshot,Temperature
+2903797,Atlantic Ocean,36.12762,16.430598999999997,,2026-09-24,509.31,Observed in snapshot,Oxygen; Salinity; Temperature
+2903826,Indian Ocean,-20.41941,102.81912,,2026-09-25,1983.28,Observed in snapshot,Oxygen; Salinity; Temperature
+2903833,Pacific Ocean,-31.70082,-104.87025,,2026-09-21,1978.04,Observed in snapshot,Oxygen; Salinity; Temperature
+2903834,Indian Ocean,-32.09283,85.16452,,2026-09-24,1988.28,Observed in snapshot,Oxygen; Salinity; Temperature
+2903840,Pacific Ocean,12.66369,-151.6507,,2026-09-21,1992.64,Observed in snapshot,Oxygen; Salinity; Temperature
+2903854,Indian Ocean,-29.312,105.0413,,2026-09-25,1484.13,Observed in snapshot,Oxygen; Salinity; Temperature
+2903858,Pacific Ocean,-15.8752,-83.7659,,2026-09-24,1929.33,Observed in snapshot,Oxygen; Salinity; Temperature
+2903862,Pacific Ocean,45.8415,177.0991,,2026-09-21,1678.78,Observed in snapshot,Oxygen; Salinity; Temperature
+2903863,Pacific Ocean,16.9131,-164.5773,,2026-09-21,1978.13,Observed in snapshot,Oxygen; Salinity; Temperature
+2903864,Indian Ocean,-44.5115,114.9875,,2026-09-22,1581.26,Observed in snapshot,Oxygen; Temperature
+2903865,Indian Ocean,-46.4079,145.0608,,2026-09-23,1973.83,Observed in snapshot,Oxygen; Salinity; Temperature
+2903866,Pacific Ocean,-41.4918,-156.9874,,2026-09-23,1974.57,Observed in snapshot,Oxygen; Salinity; Temperature
+2903869,Indian Ocean,-38.6637,37.562,,2026-09-22,1581.17,Observed in snapshot,Oxygen; Salinity; Temperature
+2903870,Indian Ocean,-49.3431,103.0655,,2026-09-22,1087.65,Observed in snapshot,Oxygen; Temperature
+2903872,Southern Ocean,-60.052,126.7686,,2026-09-22,1676.17,Observed in snapshot,Oxygen; Salinity; Temperature
+2903875,Indian Ocean,-22.493246666666668,98.86521166666667,,2026-09-25,2003.61,Observed in snapshot,Oxygen; Salinity; Temperature
+2903876,Indian Ocean,-41.43733666666667,24.450688333333332,,2026-09-25,1961.8,Observed in snapshot,Oxygen; Salinity; Temperature
+2903880,Pacific Ocean,12.053428333333333,-96.02119833333333,,2026-09-26,3923.09,Observed in snapshot,Oxygen; Salinity; Temperature
+2903885,Southern Ocean,-90.0,0.0,,2026-09-22,1855.88,Observed in snapshot,Oxygen; Salinity; Temperature
+2903900,Atlantic Ocean,-9.868813333333334,-79.814325,,2026-09-24,1895.89,Observed in snapshot,Salinity; Temperature
+2903901,Pacific Ocean,-10.780858333333333,-80.71628333333334,,2026-09-22,1967.07,Observed in snapshot,Salinity; Temperature
+2903903,Atlantic Ocean,41.27726,-25.153486666666666,,2026-09-22,1997.02,Observed in snapshot,Oxygen; Salinity; Temperature
+2903904,Pacific Ocean,9.793848833333334,-92.75439016666665,,2026-09-24,1971.54,Observed in snapshot,Salinity; Temperature
+2903909,Pacific Ocean,10.04735,148.88088,,2026-09-21,1992.55,Observed in snapshot,Oxygen; Salinity; Temperature
+2903912,Pacific Ocean,7.71082,-121.96701,,2026-09-20,1982.87,Observed in snapshot,Oxygen; Salinity; Temperature
+2903914,Indian Ocean,-25.71633,87.10717,,2026-09-21,1984.78,Observed in snapshot,Oxygen; Salinity; Temperature
+2903920,Indian Ocean,0.69797,134.12959,,2026-09-25,1984.9,Observed in snapshot,Oxygen; Salinity; Temperature
+2903924,Atlantic Ocean,-36.46112,-33.3383,,2026-09-22,1981.48,Observed in snapshot,Oxygen; Salinity; Temperature
+2903928,Atlantic Ocean,38.37029666666667,10.880495,,2026-09-22,661.22,Observed in snapshot,Oxygen; Salinity; Temperature
+2903929,Atlantic Ocean,47.630515,-35.63117666666667,,2026-09-22,3922.72,Observed in snapshot,Oxygen; Salinity; Temperature
+2903936,Pacific Ocean,-40.4634,-120.6528,,2026-09-25,992.23,Observed in snapshot,Oxygen; Salinity; Temperature
+2903937,Pacific Ocean,-57.2488,-117.6662,,2026-09-21,1724.83,Observed in snapshot,Oxygen; Salinity; Temperature
+2903939,Atlantic Ocean,-17.5156,4.2254,,2026-09-21,999.71,Observed in snapshot,Oxygen; Salinity; Temperature
+2903940,Atlantic Ocean,-13.5815,-10.0122,,2026-09-25,1959.6,Observed in snapshot,Oxygen; Salinity; Temperature
+2903947,Atlantic Ocean,-13.876076666666666,-27.42629,,2026-09-26,1962.5,Observed in snapshot,Oxygen; Salinity; Temperature
+2903951,Indian Ocean,-8.785688333333333,71.79516166666667,,2026-09-23,1946.93,Observed in snapshot,Salinity; Temperature
+2903966,Indian Ocean,-2.2462,74.3515,,2026-09-23,1091.04,Observed in snapshot,Oxygen; Salinity; Temperature
+2903968,Pacific Ocean,16.9551,-157.5289,,2026-09-25,1928.4,Observed in snapshot,Oxygen; Salinity; Temperature
+2903969,Pacific Ocean,-37.2852,156.8571,,2026-09-23,1876.72,Observed in snapshot,Oxygen; Salinity; Temperature
+2903970,Indian Ocean,-37.0365,116.705,,2026-09-26,1877.14,Observed in snapshot,Oxygen; Salinity; Temperature
+2903971,Indian Ocean,-38.5418,108.5914,,2026-09-24,1974.32,Observed in snapshot,Oxygen; Salinity; Temperature
+2903974,Pacific Ocean,20.5891,-168.5064,,2026-09-26,1090.44,Observed in snapshot,Salinity; Temperature
+2903975,Pacific Ocean,33.1442,169.0931,,2026-09-26,1680.17,Observed in snapshot,Oxygen; Salinity; Temperature
+2903976,Pacific Ocean,-30.228,-149.189,,2026-09-23,1582.77,Observed in snapshot,Salinity; Temperature
+2903985,Indian Ocean,-52.788078,81.7008,,2026-09-26,1962.39,Observed in snapshot,Oxygen; Salinity; Temperature
+2903986,Atlantic Ocean,-29.4686,-16.1222,,2026-09-20,1960.38,Observed in snapshot,Oxygen; Salinity; Temperature
+2904004,Atlantic Ocean,35.496856666666666,-59.0845,,2026-09-20,3903.66,Observed in snapshot,Oxygen; Salinity; Temperature
+2904011,Pacific Ocean,26.9962,-88.4878,,2026-09-25,1681.47,Observed in snapshot,Oxygen; Salinity; Temperature
+2904013,Indian Ocean,3.4899,87.5037,,2026-09-21,1000.39,Observed in snapshot,Oxygen; Salinity; Temperature
+2904014,Indian Ocean,-2.4146,65.6222,,2026-09-24,1985.92,Observed in snapshot,Oxygen; Salinity; Temperature
+2904023,Atlantic Ocean,38.871891,15.716081833333332,,2026-09-23,823.07,Observed in snapshot,Salinity; Temperature
+2904024,Atlantic Ocean,40.388548666666665,10.870239499999999,,2026-09-23,1007.73,Observed in snapshot,Salinity; Temperature
+2904029,Pacific Ocean,9.166706333333334,-87.628534,,2026-09-26,1998.61,Observed in snapshot,Salinity; Temperature
+2904032,Atlantic Ocean,55.214483333333334,19.210138333333333,,2026-09-26,88.18,Observed in snapshot,Oxygen; Salinity; Temperature
+2904037,Pacific Ocean,33.83970642089844,-147.38720703125,,2026-09-21,2014.37,Observed in snapshot,Oxygen; Salinity; Temperature
+2904041,Atlantic Ocean,39.88717,12.728388333333333,,2026-09-21,3501.62,Observed in snapshot,Oxygen; Salinity; Temperature
+2904044,Indian Ocean,57.002895,20.025888666666667,,2026-09-25,171.54,Observed in snapshot,Salinity; Temperature
+2904078,Atlantic Ocean,-30.9644,-28.298,,2026-09-20,992.42,Observed in snapshot,Oxygen; Salinity; Temperature
+2904085,Indian Ocean,34.948266833333335,22.9192985,,2026-09-25,1972.78,Observed in snapshot,Oxygen; Salinity; Temperature
+2904086,Atlantic Ocean,37.87197833333333,3.2270833333333333,,2026-09-26,2798.12,Observed in snapshot,Oxygen; Salinity; Temperature
+2904102,Atlantic Ocean,-32.2058875,11.423855166666666,,2026-09-22,1005.65,Observed in snapshot,Salinity; Temperature
+2904126,Atlantic Ocean,39.5337,-20.0274,,2026-09-23,983.25,Observed in snapshot,Oxygen; Salinity; Temperature
+3901578,Atlantic Ocean,9.023236666666667,-19.815061666666665,,2026-09-25,1979.88,Observed in snapshot,Oxygen; Salinity; Temperature
+3901580,Atlantic Ocean,58.55376833333333,-21.10737,,2026-09-23,1948.01,Observed in snapshot,Oxygen; Salinity; Temperature
+3901582,Atlantic Ocean,52.208776333333326,-22.99441416666667,,2026-09-22,1968.61,Observed in snapshot,Oxygen; Salinity; Temperature
+3901583,Atlantic Ocean,54.69149966666667,-26.286875166666665,,2026-09-23,1956.69,Observed in snapshot,Oxygen; Salinity; Temperature
+3901584,Atlantic Ocean,47.86121433333333,-31.29287883333333,,2026-09-23,1961.53,Observed in snapshot,Oxygen; Salinity; Temperature
+3901586,Atlantic Ocean,56.669869,-55.26875966666667,,2026-09-22,1987.57,Observed in snapshot,Oxygen; Salinity; Temperature
+3901998,Indian Ocean,-42.26649833333333,33.694251666666666,,2026-09-25,1977.57,Observed in snapshot,Oxygen; Salinity; Temperature
+3902007,Indian Ocean,-52.88064833333333,29.776235,,2026-09-25,1970.26,Observed in snapshot,Salinity; Temperature
+3902009,Indian Ocean,-59.63201166666666,39.735211666666665,,2026-09-26,1947.93,Observed in snapshot,Oxygen; Salinity; Temperature
+3902332,Atlantic Ocean,40.9019,-59.902,,2026-09-21,1836.87,Observed in snapshot,Oxygen; Salinity; Temperature
+3902340,Pacific Ocean,19.5556,-177.915,,2026-09-20,1979.09,Observed in snapshot,Oxygen; Salinity; Temperature
+3902341,Pacific Ocean,16.9997,147.7634,,2026-09-25,1987.3,Observed in snapshot,Oxygen; Salinity; Temperature
+3902343,Pacific Ocean,19.9249,176.4772,,2026-09-20,1981.27,Observed in snapshot,Oxygen; Salinity; Temperature
+3902345,Indian Ocean,15.5573,143.3027,,2026-09-23,2014.62,Observed in snapshot,Oxygen; Salinity; Temperature
+3902348,Atlantic Ocean,26.0269,-57.2505,,2026-09-22,992.71,Observed in snapshot,Oxygen; Salinity; Temperature
+3902454,Pacific Ocean,11.153,173.996,,2026-09-25,1880.62,Observed in snapshot,Oxygen; Salinity; Temperature
+3902465,Arctic Ocean,72.13638333333333,4.86888,,2026-09-24,1966.17,Observed in snapshot,Oxygen; Salinity; Temperature
+3902476,Atlantic Ocean,15.940591666666666,-19.369976666666666,,2026-09-24,1996.29,Observed in snapshot,Salinity; Temperature
+3902490,Indian Ocean,0.691716,69.30298283333333,,2026-09-24,1971.57,Observed in snapshot,Oxygen; Salinity; Temperature
+3902500,Atlantic Ocean,39.54602666666667,3.758005,,2026-09-26,1319.9,Observed in snapshot,Oxygen; Salinity; Temperature
+3902506,Atlantic Ocean,48.794936666666665,-19.124906666666668,,2026-09-25,1965.88,Observed in snapshot,Oxygen; Salinity; Temperature
+3902539,Pacific Ocean,8.47275,-109.80749,,2026-09-22,1990.43,Observed in snapshot,Oxygen; Salinity; Temperature
+3902542,Pacific Ocean,8.0669,172.46781,,2026-09-23,1496.29,Observed in snapshot,Oxygen; Salinity; Temperature
+3902554,Indian Ocean,-30.7729,43.4508,,2026-09-22,1582.51,Observed in snapshot,Oxygen; Salinity; Temperature
+3902563,Indian Ocean,-25.246391666666668,89.80778333333333,,2026-09-24,1978.93,Observed in snapshot,Oxygen; Salinity; Temperature
+3902585,Pacific Ocean,-8.350508333333334,-81.746275,,2026-09-26,2008.88,Observed in snapshot,Salinity; Temperature
+3902587,Atlantic Ocean,38.707813333333334,-24.889676666666666,,2026-09-22,1972.51,Observed in snapshot,Oxygen; Salinity; Temperature
+3902590,Atlantic Ocean,42.192895,-19.994188333333334,,2026-09-24,3622.25,Observed in snapshot,Temperature
+3902608,Atlantic Ocean,39.78201166666667,-37.22884,,2026-09-22,3965.88,Observed in snapshot,Oxygen; Salinity; Temperature
+3902612,Pacific Ocean,-44.6416,-155.496,,2026-09-24,987.31,Observed in snapshot,Oxygen; Salinity; Temperature
+3902615,Atlantic Ocean,26.33,-40.293,,2026-09-26,998.58,Observed in snapshot,Oxygen; Salinity; Temperature
+3902626,Atlantic Ocean,42.12927666666667,18.823613333333334,,2026-09-24,86.4,Observed in snapshot,Salinity; Temperature
+3902642,Atlantic Ocean,-27.1082,10.5563,,2026-09-26,1975.93,Observed in snapshot,Oxygen; Salinity; Temperature
+3902644,Pacific Ocean,-33.9377,155.2408,,2026-09-25,1976.11,Observed in snapshot,Oxygen; Salinity; Temperature
+3902645,Indian Ocean,-25.9942,108.6241,,2026-09-23,1878.59,Observed in snapshot,Oxygen; Salinity; Temperature
+3902646,Indian Ocean,-49.9115,27.2341,,2026-09-24,1971.93,Observed in snapshot,Oxygen; Salinity; Temperature
+3902647,Indian Ocean,-57.1963,25.1398,,2026-09-26,1971.52,Observed in snapshot,Oxygen; Salinity; Temperature
+3902649,Indian Ocean,-57.7343,36.8285,,2026-09-21,1972.2,Observed in snapshot,Oxygen; Salinity; Temperature
+3902650,Indian Ocean,-41.3087,20.3526,,2026-09-26,1483.06,Observed in snapshot,Oxygen; Salinity; Temperature
+3902651,Pacific Ocean,35.6786,-166.4893,,2026-09-21,1384.88,Observed in snapshot,Oxygen; Salinity; Temperature
+3902660,Atlantic Ocean,-15.3863,-9.8154,,2026-09-20,989.88,Observed in snapshot,Oxygen; Salinity; Temperature
+3902664,Arctic Ocean,77.25150166666667,2.50046,,2026-09-23,1999.71,Observed in snapshot,Oxygen; Salinity; Temperature
+3902670,Pacific Ocean,-16.111383333333333,-109.21116333333333,,2026-09-24,2015.67,Observed in snapshot,Oxygen; Salinity; Temperature
+3902682,Atlantic Ocean,-3.1896,-22.6017,,2026-09-22,991.28,Observed in snapshot,Oxygen; Salinity; Temperature
+3902691,Atlantic Ocean,38.96665483333334,6.100807166666668,,2026-09-26,1996.06,Observed in snapshot,Salinity; Temperature
+3902693,Pacific Ocean,26.5227,-93.7865,,2026-09-22,1384.44,Observed in snapshot,Salinity; Temperature
+3902695,Indian Ocean,32.84683666666667,24.77429,,2026-09-24,2022.6,Observed in snapshot,Oxygen; Salinity; Temperature
+3902708,Atlantic Ocean,-0.9656699895858765,3.083216667175293,,2026-09-20,2008.41,Observed in snapshot,Oxygen; Salinity; Temperature
+3902709,Pacific Ocean,37.13473129272461,-177.54159545898438,,2026-09-25,1991.13,Observed in snapshot,Oxygen; Salinity; Temperature
+3902748,Atlantic Ocean,-40.4253,-20.9065,,2026-09-26,1943.68,Observed in snapshot,Oxygen; Salinity; Temperature
+3902749,Atlantic Ocean,-4.417,-30.9367,,2026-09-25,1974.05,Observed in snapshot,Oxygen; Salinity; Temperature
+3902750,Arabian Sea,8.100268,62.606678,,2026-09-21,1975.4,Observed in snapshot,Salinity; Temperature
+3902751,Arabian Sea,10.23496,62.564285,,2026-09-21,1975.38,Observed in snapshot,Salinity; Temperature
+3902754,Arabian Sea,13.071178,62.591541,,2026-09-23,1975.73,Observed in snapshot,Salinity; Temperature
+3902755,Arabian Sea,14.938702,63.482521,,2026-09-26,1974.8,Observed in snapshot,Salinity; Temperature
+3902758,Indian Ocean,34.19487,25.310673333333334,,2026-09-20,3841.7,Observed in snapshot,Oxygen; Salinity; Temperature
+3902768,Pacific Ocean,39.959,165.143,,2026-09-24,1990.37,Observed in snapshot,Oxygen; Salinity; Temperature
+3902769,Pacific Ocean,38.821,165.359,,2026-09-25,1992.28,Observed in snapshot,Oxygen; Salinity; Temperature
+3902771,Atlantic Ocean,-37.09108166666667,19.738908333333335,,2026-09-22,1980.37,Observed in snapshot,Salinity; Temperature
+3902772,Atlantic Ocean,54.60432052612305,-15.150376319885254,,2026-09-22,1988.71,Observed in snapshot,Oxygen; Salinity; Temperature
+3902798,Atlantic Ocean,47.5702,-12.3824,,2026-09-21,1012.73,Observed in snapshot,Oxygen; Salinity; Temperature
+3902810,Atlantic Ocean,44.5291,-27.0456,,2026-09-23,1968.89,Observed in snapshot,Salinity; Temperature
+3902814,Arctic Ocean,71.61181833333333,2.1363016666666668,,2026-09-24,3177.01,Observed in snapshot,Oxygen; Salinity; Temperature
+3902815,Atlantic Ocean,58.042236328125,-10.325178146362305,,2026-09-25,1977.18,Observed in snapshot,Salinity; Temperature
+3902820,Atlantic Ocean,44.6734,-41.9237,,2026-09-20,1972.47,Observed in snapshot,Salinity; Temperature
+3902843,Atlantic Ocean,0.39786099999999996,-19.234813999999997,,2026-09-25,1977.31,Observed in snapshot,Salinity; Temperature
+4902554,Pacific Ocean,47.491981506347656,-134.91844177246094,,2026-09-21,1996.27,Observed in snapshot,Salinity; Temperature
+4902576,Atlantic Ocean,33.415443420410156,-39.075828552246094,,2026-09-22,1958.28,Observed in snapshot,Salinity; Temperature
+4902577,Atlantic Ocean,42.16844940185547,-63.8018798828125,,2026-09-22,1988.99,Observed in snapshot,Salinity; Temperature
+4902578,Atlantic Ocean,45.56550598144531,-38.42481231689453,,2026-09-24,1966.17,Observed in snapshot,Salinity; Temperature
+4902580,Atlantic Ocean,58.82685852050781,-19.820093154907227,,2026-09-24,1985.94,Observed in snapshot,Salinity; Temperature
+4902582,Atlantic Ocean,56.25640869140625,-10.66557788848877,,2026-09-20,1966.63,Observed in snapshot,Salinity; Temperature
+4902583,Pacific Ocean,45.03852844238281,-139.1409454345703,,2026-09-25,1988.86,Observed in snapshot,Salinity; Temperature
+4902584,Pacific Ocean,44.21384811401367,-140.94302368164062,,2026-09-20,1997.36,Observed in snapshot,Salinity; Temperature
+4902585,Pacific Ocean,57.27460479736328,-140.6982421875,,2026-09-25,1967.45,Observed in snapshot,Salinity; Temperature
+4902586,Pacific Ocean,57.501808166503906,-149.17254638671875,,2026-09-20,1953.57,Observed in snapshot,Salinity; Temperature
+4902587,Pacific Ocean,55.4013671875,-149.01930236816406,,2026-09-24,1944.2,Observed in snapshot,Salinity; Temperature
+4902588,Pacific Ocean,52.97977828979492,-153.0151824951172,,2026-09-23,1954.24,Observed in snapshot,Salinity; Temperature
+4902589,Pacific Ocean,52.912017822265625,-144.23110961914062,,2026-09-20,1937.95,Observed in snapshot,Salinity; Temperature
+4902597,Pacific Ocean,49.932830810546875,-138.979736328125,,2026-09-25,1954.28,Observed in snapshot,Salinity; Temperature
+4902598,Atlantic Ocean,38.86246871948242,-40.53044128417969,,2026-09-21,1972.98,Observed in snapshot,Salinity; Temperature
+4902599,Atlantic Ocean,36.635589599609375,-49.25165939331055,,2026-09-25,1961.28,Observed in snapshot,Salinity; Temperature
+4902600,Atlantic Ocean,33.46540832519531,-53.471431732177734,,2026-09-25,1959.16,Observed in snapshot,Salinity; Temperature
+4902612,Pacific Ocean,50.13487243652344,179.8465576171875,,2026-09-24,2005.9,Observed in snapshot,Salinity; Temperature
+4902613,Pacific Ocean,56.31916427612305,-144.88075256347656,,2026-09-20,1993.22,Observed in snapshot,Salinity; Temperature
+4902620,Indian Ocean,-35.22114944458008,28.062009811401367,,2026-09-20,1970.27,Observed in snapshot,Salinity; Temperature
+4902625,Pacific Ocean,38.2924690246582,-143.7234344482422,,2026-09-21,1941.03,Observed in snapshot,Salinity; Temperature
+4902626,Indian Ocean,1.0163500308990479,63.75257873535156,,2026-09-26,1964.96,Observed in snapshot,Salinity; Temperature
+4902628,Indian Ocean,-42.385101318359375,50.39384078979492,,2026-09-20,1974.61,Observed in snapshot,Salinity; Temperature
+4902651,Atlantic Ocean,36.2856559753418,-59.092411041259766,,2026-09-25,1961.53,Observed in snapshot,Salinity; Temperature
+4902652,Atlantic Ocean,56.49109649658203,-47.839080810546875,,2026-09-21,1976.9,Observed in snapshot,Salinity; Temperature
+4902660,Pacific Ocean,54.81698226928711,-132.46902465820312,,2026-09-24,49.44,Observed in snapshot,Temperature
+4902662,Pacific Ocean,50.9247932434082,-131.54556274414062,,2026-09-26,1968.05,Observed in snapshot,Salinity; Temperature
+4902663,Pacific Ocean,52.02927017211914,-135.66748046875,,2026-09-26,1973.75,Observed in snapshot,Salinity; Temperature
+4902674,Atlantic Ocean,37.991661071777344,-44.38615036010742,,2026-09-24,1954.45,Observed in snapshot,Salinity; Temperature
+4902675,Atlantic Ocean,55.90245056152344,-47.95650863647461,,2026-09-24,1952.36,Observed in snapshot,Salinity; Temperature
+4902676,Atlantic Ocean,39.54679870605469,-65.03656005859375,,2026-09-25,1970.89,Observed in snapshot,Salinity; Temperature
+4902677,Atlantic Ocean,40.10879135131836,-43.35865020751953,,2026-09-25,1953.88,Observed in snapshot,Salinity; Temperature
+4902678,Atlantic Ocean,37.34983825683594,-57.72142028808594,,2026-09-23,1957.12,Observed in snapshot,Salinity; Temperature
+4902679,Pacific Ocean,51.54098129272461,-137.29144287109375,,2026-09-24,1962.83,Observed in snapshot,Salinity; Temperature
+4902684,Atlantic Ocean,56.39302062988281,-53.34566879272461,,2026-09-24,961.37,Observed in snapshot,Salinity; Temperature
+4902685,Atlantic Ocean,56.80078125,-51.622291564941406,,2026-09-24,976.82,Observed in snapshot,Salinity; Temperature
+4902686,Atlantic Ocean,49.76329040527344,-37.2599983215332,,2026-09-24,975.15,Observed in snapshot,Salinity; Temperature
+4902687,Atlantic Ocean,61.160030364990234,-53.285118103027344,,2026-09-26,1961.04,Observed in snapshot,Salinity; Temperature
+4902688,Atlantic Ocean,50.29941940307617,-47.48657989501953,,2026-09-26,1966.73,Observed in snapshot,Salinity; Temperature
+4902719,Atlantic Ocean,60.76483154296875,-35.47359085083008,,2026-09-24,1967.08,Observed in snapshot,Salinity; Temperature
+4902722,Atlantic Ocean,59.07326126098633,-48.124229431152344,,2026-09-26,1964.7,Observed in snapshot,Salinity; Temperature
+4902725,Atlantic Ocean,41.59413146972656,-60.54413986206055,,2026-09-21,1975.73,Observed in snapshot,Salinity; Temperature
+4902726,Atlantic Ocean,57.82891845703125,-52.19276809692383,,2026-09-25,1972.75,Observed in snapshot,Salinity; Temperature
+4902727,Atlantic Ocean,59.64506912231445,-47.761199951171875,,2026-09-21,1972.17,Observed in snapshot,Salinity; Temperature
+4902729,Atlantic Ocean,60.453739166259766,-53.19110870361328,,2026-09-25,1976.06,Observed in snapshot,Salinity; Temperature
+4902730,Atlantic Ocean,56.198360443115234,-48.50312042236328,,2026-09-23,1981.07,Observed in snapshot,Salinity; Temperature
+4902731,Atlantic Ocean,50.60221862792969,-47.719451904296875,,2026-09-23,1961.04,Observed in snapshot,Salinity; Temperature
+4902732,Atlantic Ocean,58.944889068603516,-41.982398986816406,,2026-09-24,1978.36,Observed in snapshot,Salinity; Temperature
+4902733,Atlantic Ocean,39.72568130493164,-67.48423767089844,,2026-09-24,1983.05,Observed in snapshot,Salinity; Temperature
+4902734,Atlantic Ocean,58.91958999633789,-49.824981689453125,,2026-09-24,1973.16,Observed in snapshot,Salinity; Temperature
+4902735,Atlantic Ocean,54.36376190185547,-46.82561111450195,,2026-09-23,1974.22,Observed in snapshot,Salinity; Temperature
+4902736,Atlantic Ocean,57.73735046386719,-52.03955841064453,,2026-09-24,1960.5,Observed in snapshot,Salinity; Temperature
+4903456,Atlantic Ocean,39.7075,-61.7791,,2026-09-26,1978.88,Observed in snapshot,Oxygen; Salinity; Temperature
+4903459,Atlantic Ocean,2.3714,-47.086,,2026-09-24,1982.28,Observed in snapshot,Oxygen; Salinity; Temperature
+4903462,Atlantic Ocean,12.439,-54.9049,,2026-09-24,1980.71,Observed in snapshot,Oxygen; Salinity; Temperature
+4903463,Atlantic Ocean,5.225,-23.079,,2026-09-25,995.56,Observed in snapshot,Oxygen; Salinity; Temperature
+4903485,Atlantic Ocean,30.7596,-11.5881,,2026-09-24,1878.4,Observed in snapshot,Oxygen; Salinity; Temperature
+4903488,Atlantic Ocean,59.4018,-23.109,,2026-09-26,998.28,Observed in snapshot,Oxygen; Salinity; Temperature
+4903532,Atlantic Ocean,57.5509,-58.5251,,2026-09-26,996.35,Observed in snapshot,Oxygen; Salinity; Temperature
+4903567,Atlantic Ocean,25.6629,-44.2348,,2026-09-21,1984.96,Observed in snapshot,Oxygen; Salinity; Temperature
+4903570,Atlantic Ocean,29.9872,-71.1012,,2026-09-24,1968.26,Observed in snapshot,Oxygen; Salinity; Temperature
+4903571,Atlantic Ocean,20.9182,-33.5794,,2026-09-21,980.72,Observed in snapshot,Oxygen; Salinity; Temperature
+4903587,Pacific Ocean,31.3595,-159.932,,2026-09-23,1681.28,Observed in snapshot,Oxygen; Salinity; Temperature
+4903590,Pacific Ocean,55.5169,-143.8777,,2026-09-25,1579.44,Observed in snapshot,Oxygen; Salinity; Temperature
+4903591,Pacific Ocean,46.2215,-149.2146,,2026-09-25,1579.39,Observed in snapshot,Oxygen; Salinity; Temperature
+4903614,Pacific Ocean,41.694,154.625,,2026-09-26,1976.83,Observed in snapshot,Oxygen; Salinity; Temperature
+4903615,Indian Ocean,29.671,138.737,,2026-09-26,1828.65,Observed in snapshot,Oxygen; Salinity; Temperature
+4903643,Atlantic Ocean,12.588535,-46.019058333333334,,2026-09-20,1992.45,Observed in snapshot,Salinity; Temperature
+4903660,Arabian Sea,15.987880833333334,62.8427725,,2026-09-24,1020.42,Observed in snapshot,Oxygen; Salinity; Temperature
+4903668,Atlantic Ocean,38.17397,-36.19557833333333,,2026-09-24,1966.02,Observed in snapshot,Salinity; Temperature
+4903672,Arctic Ocean,72.82815166666667,1.2728883333333334,,2026-09-21,2000.8,Observed in snapshot,Salinity; Temperature
+4903679,Atlantic Ocean,41.65763166666667,10.634356666666667,,2026-09-22,1463.64,Observed in snapshot,Salinity; Temperature
+4903685,Atlantic Ocean,35.26992166666667,-9.523928333333334,,2026-09-21,1966.87,Observed in snapshot,Oxygen; Salinity; Temperature
+4903716,Pacific Ocean,17.99423,-132.25464,,2026-09-24,1994.11,Observed in snapshot,Oxygen; Salinity; Temperature
+4903717,Pacific Ocean,-8.02181,-179.49078,,2026-09-26,1536.68,Observed in snapshot,Salinity; Temperature
+4903739,Atlantic Ocean,39.0904675,-35.05372016666667,,2026-09-23,1969.0,Observed in snapshot,Oxygen; Salinity; Temperature
+4903744,Indian Ocean,-46.0222,28.5399,,2026-09-25,1973.67,Observed in snapshot,Oxygen; Salinity; Temperature
+4903745,Indian Ocean,-34.0161,74.1565,,2026-09-24,1582.27,Observed in snapshot,Oxygen; Salinity; Temperature
+4903748,Pacific Ocean,46.3845,-167.6528,,2026-09-22,1875.47,Observed in snapshot,Oxygen; Salinity; Temperature
+4903750,Pacific Ocean,-50.3192,-179.9773,,2026-09-20,1285.34,Observed in snapshot,Oxygen; Salinity; Temperature
+4903751,Indian Ocean,-34.5561,82.5583,,2026-09-26,1680.71,Observed in snapshot,Oxygen; Salinity; Temperature
+4903752,Pacific Ocean,-57.3974,-95.4937,,2026-09-24,1970.09,Observed in snapshot,Oxygen; Salinity; Temperature
+4903755,Southern Ocean,-62.9863,-114.9493,,2026-09-26,1479.94,Observed in snapshot,Oxygen; Salinity; Temperature
+4903757,Atlantic Ocean,-59.7105,-70.6273,,2026-09-25,1576.87,Observed in snapshot,Oxygen; Salinity; Temperature
+4903759,Indian Ocean,-20.806771666666666,84.3452,,2026-09-22,1959.13,Observed in snapshot,Oxygen; Salinity; Temperature
+4903760,Atlantic Ocean,37.029762166666664,-1.6440291666666667,,2026-09-20,1328.32,Observed in snapshot,Oxygen; Salinity; Temperature
+4903763,Atlantic Ocean,36.91219666666667,-67.62094833333333,,2026-09-26,3943.22,Observed in snapshot,Oxygen; Salinity; Temperature
+4903774,Arctic Ocean,71.44333400000001,-63.021196333333336,,2026-09-24,981.31,Observed in snapshot,Salinity; Temperature
+4903782,Atlantic Ocean,37.44856333333333,5.815113333333334,,2026-09-23,1968.41,Observed in snapshot,Salinity; Temperature
+4903788,Atlantic Ocean,-17.431383333333333,-72.81871333333333,,2026-09-23,1984.71,Observed in snapshot,Salinity; Temperature
+4903797,Indian Ocean,61.644891666666666,20.023581666666665,,2026-09-22,113.77,Observed in snapshot,Salinity; Temperature
+4903817,Atlantic Ocean,40.077018333333335,13.295223333333333,,2026-09-24,2007.56,Observed in snapshot,Oxygen; Salinity; Temperature
+4903818,Atlantic Ocean,37.10026666666667,1.7841933333333333,,2026-09-23,2006.42,Observed in snapshot,Oxygen; Salinity; Temperature
+4903821,Indian Ocean,-38.298505,55.321751666666664,,2026-09-26,1961.28,Observed in snapshot,Oxygen; Salinity; Temperature
+4903831,Atlantic Ocean,-17.4246,4.5289,,2026-09-23,987.04,Observed in snapshot,Oxygen; Salinity; Temperature
+4903832,Indian Ocean,-9.7676,77.168,,2026-09-25,1963.22,Observed in snapshot,Oxygen; Salinity; Temperature
+4903847,Atlantic Ocean,42.35980616666667,9.833051333333334,,2026-09-26,500.51,Observed in snapshot,Oxygen; Salinity; Temperature
+4903848,Atlantic Ocean,37.39731583333333,16.439436833333332,,2026-09-25,998.03,Observed in snapshot,Oxygen; Salinity; Temperature
+4903849,Pacific Ocean,51.6775,-150.6226,,2026-09-24,1972.12,Observed in snapshot,Oxygen; Salinity; Temperature
+4903850,Pacific Ocean,44.1404,154.7453,,2026-09-23,1973.82,Observed in snapshot,Oxygen; Salinity; Temperature
+4903851,Indian Ocean,33.1989,134.9446,,2026-09-23,928.02,Observed in snapshot,Oxygen; Salinity; Temperature
+4903852,Atlantic Ocean,-5.2016,-7.7776,,2026-09-21,1978.12,Observed in snapshot,Oxygen; Salinity; Temperature
+4903855,Pacific Ocean,0.0622,-155.1452,,2026-09-24,1979.18,Observed in snapshot,Oxygen; Salinity; Temperature
+4903856,Indian Ocean,-48.3261,21.3405,,2026-09-22,1874.58,Observed in snapshot,Oxygen; Salinity; Temperature
+4903857,Indian Ocean,-46.844,21.1148,,2026-09-23,1874.85,Observed in snapshot,Oxygen; Salinity; Temperature
+4903858,Atlantic Ocean,-54.5546,14.2594,,2026-09-24,1923.57,Observed in snapshot,Oxygen; Salinity; Temperature
+4903860,Pacific Ocean,33.1267,174.8953,,2026-09-25,1582.22,Observed in snapshot,Oxygen; Salinity; Temperature
+4903865,Indian Ocean,-52.048652666666676,78.589597,,2026-09-25,1961.6,Observed in snapshot,Oxygen; Salinity; Temperature
+4903867,Atlantic Ocean,-37.40190316666666,10.688858999999999,,2026-09-22,1963.63,Observed in snapshot,Salinity; Temperature
+4903868,Atlantic Ocean,-37.0298,-50.5613,,2026-09-24,1006.53,Observed in snapshot,Oxygen; Salinity; Temperature
+4903886,Pacific Ocean,-16.118001666666668,-133.758415,,2026-09-25,2001.09,Observed in snapshot,Salinity; Temperature
+4903887,Pacific Ocean,-17.942993333333334,-96.11173666666667,,2026-09-25,2005.24,Observed in snapshot,Salinity; Temperature
+4903889,Atlantic Ocean,-22.273076666666668,-72.8796,,2026-09-21,1969.48,Observed in snapshot,Salinity; Temperature
+4903894,Atlantic Ocean,47.881305,-40.194678333333336,,2026-09-25,3948.23,Observed in snapshot,Salinity; Temperature
+4903900,Indian Ocean,59.11857,21.02425,,2026-09-26,153.51,Observed in snapshot,Salinity; Temperature
+4903904,Atlantic Ocean,14.1038,-68.1988,,2026-09-20,1928.47,Observed in snapshot,Oxygen; Salinity; Temperature
+4903909,Atlantic Ocean,36.644929833333336,0.230195,,2026-09-24,1974.06,Observed in snapshot,Salinity; Temperature
+4903911,Pacific Ocean,25.1644,-89.6357,,2026-09-26,992.53,Observed in snapshot,Salinity; Temperature
+4903913,Atlantic Ocean,50.1877,-33.1484,,2026-09-20,1984.68,Observed in snapshot,Oxygen; Salinity; Temperature
+4903929,Atlantic Ocean,-4.525243282318115,4.289646625518799,,2026-09-21,1993.86,Observed in snapshot,Salinity; Temperature
+4903932,Atlantic Ocean,60.290236166666666,-52.71313983333333,,2026-09-25,1998.26,Observed in snapshot,Oxygen; Salinity; Temperature
+4903957,Pacific Ocean,13.2627,152.7207,,2026-09-22,1730.19,Observed in snapshot,Salinity; Temperature
+4903970,Southern Ocean,-90.0,0.0,,2026-09-25,1973.03,Observed in snapshot,Oxygen; Salinity; Temperature
+4903971,Atlantic Ocean,-37.8391,-27.663,,2026-09-25,1976.03,Observed in snapshot,Oxygen; Salinity; Temperature
+4903974,Indian Ocean,34.229432833333334,32.9805585,,2026-09-26,1996.2,Observed in snapshot,Oxygen; Salinity; Temperature
+4903976,Atlantic Ocean,54.325853333333335,-25.454673333333332,,2026-09-25,2384.97,Observed in snapshot,Oxygen; Salinity; Temperature
+4903992,Atlantic Ocean,54.994155,-16.829905,,2026-09-26,1575.19,Observed in snapshot,Salinity; Temperature
+4904020,Atlantic Ocean,31.6949,-18.4152,,2026-09-25,991.06,Observed in snapshot,Oxygen; Salinity; Temperature
+4904021,Atlantic Ocean,5.3197,0.2616,,2026-09-21,1883.0,Observed in snapshot,Oxygen; Salinity; Temperature
+4904022,Indian Ocean,61.1113695,20.14576883333333,,2026-09-23,92.92,Observed in snapshot,Oxygen; Salinity; Temperature
+4904029,Atlantic Ocean,26.6252,-41.6822,,2026-09-22,1949.52,Observed in snapshot,Oxygen; Salinity; Temperature
+4904038,Arctic Ocean,78.428263,6.474766333333334,,2026-09-22,1768.4,Observed in snapshot,Oxygen; Salinity; Temperature
+5905505,Pacific Ocean,-40.354335,167.44900833333332,,2026-09-23,1108.31,Observed in snapshot,Oxygen; Salinity; Temperature
+5905531,Indian Ocean,-29.487936666666666,108.19036666666668,,2026-09-25,1952.42,Observed in snapshot,Oxygen; Salinity; Temperature
+5905555,Pacific Ocean,-57.58790833333334,-136.417085,,2026-09-25,1965.33,Observed in snapshot,Oxygen; Salinity; Temperature
+5905556,Pacific Ocean,-59.11593333333334,-132.27371333333335,,2026-09-21,973.87,Observed in snapshot,Oxygen; Salinity; Temperature
+5905568,Pacific Ocean,-34.22,154.599,,2026-09-24,1679.4,Observed in snapshot,Oxygen; Salinity; Temperature
+5905597,Pacific Ocean,-55.9271415,167.83215733333333,,2026-09-25,1967.38,Observed in snapshot,Oxygen; Salinity; Temperature
+5905598,Pacific Ocean,-57.83277116666667,147.60017166666665,,2026-09-20,1954.11,Observed in snapshot,Oxygen; Salinity; Temperature
+5905617,Pacific Ocean,-55.456595666666665,164.54000533333334,,2026-09-25,1967.46,Observed in snapshot,Oxygen; Salinity; Temperature
+5906229,Pacific Ocean,-49.705,-165.451,,2026-09-23,1972.08,Observed in snapshot,Salinity; Temperature
+5906244,Southern Ocean,-90.0,0.0,,2026-09-26,1576.22,Observed in snapshot,Oxygen; Salinity; Temperature
+5906246,Atlantic Ocean,-24.461,6.972,,2026-09-23,1681.84,Observed in snapshot,Oxygen; Temperature
+5906294,Pacific Ocean,30.951,-124.947,,2026-09-23,1583.02,Observed in snapshot,Oxygen; Salinity; Temperature
+5906302,Pacific Ocean,1.491,-165.487,,2026-09-24,1979.26,Observed in snapshot,Oxygen; Salinity; Temperature
+5906303,Pacific Ocean,2.783,-175.587,,2026-09-21,1978.9,Observed in snapshot,Salinity; Temperature
+5906304,Pacific Ocean,-35.6323,-172.4287,,2026-09-20,1088.01,Observed in snapshot,Oxygen; Salinity; Temperature
+5906316,Southern Ocean,-90.0,0.0,,2026-09-21,1870.81,Observed in snapshot,Oxygen; Salinity; Temperature
+5906318,Pacific Ocean,-28.689,173.988,,2026-09-20,1681.75,Observed in snapshot,Oxygen; Salinity; Temperature
+5906319,Pacific Ocean,-43.566,-149.545,,2026-09-20,1777.13,Observed in snapshot,Oxygen; Salinity; Temperature
+5906339,Atlantic Ocean,12.787,-52.71,,2026-09-23,1976.12,Observed in snapshot,Salinity; Temperature
+5906340,Atlantic Ocean,29.333,-48.485,,2026-09-24,1778.44,Observed in snapshot,Oxygen; Salinity; Temperature
+5906437,Atlantic Ocean,11.676,-75.41,,2026-09-23,1980.04,Observed in snapshot,Oxygen; Salinity; Temperature
+5906440,Atlantic Ocean,48.554,-39.169,,2026-09-22,1578.42,Observed in snapshot,Oxygen; Salinity; Temperature
+5906443,Pacific Ocean,-48.8537,-173.8012,,2026-09-26,1971.15,Observed in snapshot,Oxygen; Salinity; Temperature
+5906448,Pacific Ocean,-17.1818,-118.4037,,2026-09-20,1583.45,Observed in snapshot,Oxygen; Salinity; Temperature
+5906449,Pacific Ocean,18.3246,-116.4728,,2026-09-22,1287.39,Observed in snapshot,Oxygen; Salinity; Temperature
+5906450,Pacific Ocean,-13.359,-116.7708,,2026-09-24,1584.43,Observed in snapshot,Oxygen; Salinity; Temperature
+5906468,Pacific Ocean,26.1704,-119.4434,,2026-09-26,1682.18,Observed in snapshot,Oxygen; Salinity; Temperature
+5906471,Pacific Ocean,16.6171,-147.0602,,2026-09-24,1583.49,Observed in snapshot,Oxygen; Salinity; Temperature
+5906473,Pacific Ocean,0.6681,-133.1186,,2026-09-24,1979.38,Observed in snapshot,Oxygen; Salinity; Temperature
+5906474,Pacific Ocean,-4.4393,-173.0036,,2026-09-26,1978.7,Observed in snapshot,Oxygen; Salinity; Temperature
+5906479,Pacific Ocean,12.0308,-90.1604,,2026-09-25,1978.46,Observed in snapshot,Oxygen; Salinity; Temperature
+5906480,Pacific Ocean,11.5126,-90.5426,,2026-09-25,1977.66,Observed in snapshot,Oxygen; Salinity; Temperature
+5906487,Atlantic Ocean,-48.886,-33.732,,2026-09-20,1478.68,Observed in snapshot,Oxygen; Salinity; Temperature
+5906488,Atlantic Ocean,-39.691,-27.567,,2026-09-25,1581.19,Observed in snapshot,Oxygen; Salinity; Temperature
+5906489,Atlantic Ocean,-43.246,-12.286,,2026-09-21,1579.96,Observed in snapshot,Oxygen; Salinity; Temperature
+5906490,Atlantic Ocean,-28.973,-23.653,,2026-09-24,1580.27,Observed in snapshot,Oxygen; Salinity; Temperature
+5906491,Atlantic Ocean,-26.887,-37.453,,2026-09-21,1583.47,Observed in snapshot,Oxygen; Salinity; Temperature
+5906492,Atlantic Ocean,-26.566,-30.358,,2026-09-20,1976.23,Observed in snapshot,Oxygen; Salinity; Temperature
+5906500,Indian Ocean,-29.574,57.439,,2026-09-26,1483.32,Observed in snapshot,Salinity; Temperature
+5906501,Indian Ocean,-42.891,105.701,,2026-09-24,1581.47,Observed in snapshot,Oxygen; Salinity; Temperature
+5906510,Indian Ocean,32.3817,132.5124,,2026-09-26,1582.49,Observed in snapshot,Oxygen; Salinity; Temperature
+5906511,Pacific Ocean,31.1966,158.4225,,2026-09-24,1582.59,Observed in snapshot,Oxygen; Salinity; Temperature
+5906512,Pacific Ocean,31.0155,159.937,,2026-09-25,1581.74,Observed in snapshot,Oxygen; Salinity; Temperature
+5906515,Pacific Ocean,25.135,152.7344,,2026-09-21,1779.61,Observed in snapshot,Oxygen; Salinity; Temperature
+5906518,Indian Ocean,35.6218,143.1664,,2026-09-24,1676.77,Observed in snapshot,Oxygen; Salinity; Temperature
+5906519,Indian Ocean,15.7124,124.9572,,2026-09-24,1584.35,Observed in snapshot,Oxygen; Salinity; Temperature
+5906523,Pacific Ocean,29.1466,-130.9037,,2026-09-23,1582.65,Observed in snapshot,Oxygen; Salinity; Temperature
+5906525,Atlantic Ocean,-41.274,4.618,,2026-09-26,1974.4,Observed in snapshot,Oxygen; Salinity; Temperature
+5906531,Pacific Ocean,46.8527,-143.031,,2026-09-25,1481.45,Observed in snapshot,Oxygen; Salinity; Temperature
+5906533,Pacific Ocean,52.3574,-156.3143,,2026-09-20,1480.67,Observed in snapshot,Oxygen; Salinity; Temperature
+5906534,Pacific Ocean,50.1174,170.2914,,2026-09-24,1481.16,Observed in snapshot,Oxygen; Salinity; Temperature
+5906535,Pacific Ocean,54.6973,175.4498,,2026-09-23,1578.07,Observed in snapshot,Oxygen; Salinity; Temperature
+5906536,Indian Ocean,-39.4941,53.4921,,2026-09-26,1974.97,Observed in snapshot,Oxygen; Temperature
+5906537,Indian Ocean,-11.1709,48.7742,,2026-09-26,1732.42,Observed in snapshot,Oxygen; Salinity; Temperature
+5906538,Indian Ocean,-31.3876,51.5833,,2026-09-22,1782.12,Observed in snapshot,Oxygen; Salinity; Temperature
+5906539,Indian Ocean,-9.4903,65.3967,,2026-09-22,1732.74,Observed in snapshot,Oxygen; Salinity; Temperature
+5906540,Indian Ocean,-13.8513,42.0041,,2026-09-23,1732.12,Observed in snapshot,Oxygen; Salinity; Temperature
+5906545,Pacific Ocean,-40.2709,-131.3044,,2026-09-23,1974.61,Observed in snapshot,Oxygen; Salinity; Temperature
+5906546,Pacific Ocean,-56.0925,-81.2045,,2026-09-21,1578.83,Observed in snapshot,Oxygen; Salinity; Temperature
+5906549,Pacific Ocean,-18.4715,-156.2846,,2026-09-23,1583.58,Observed in snapshot,Oxygen; Salinity; Temperature
+5906550,Pacific Ocean,-38.6768,-145.8018,,2026-09-25,1679.75,Observed in snapshot,Oxygen; Salinity; Temperature
+5906551,Pacific Ocean,-39.0914,-145.2089,,2026-09-26,1483.14,Observed in snapshot,Oxygen; Salinity; Temperature
+5906552,Pacific Ocean,-49.2561,-106.8331,,2026-09-25,1481.39,Observed in snapshot,Oxygen; Salinity; Temperature
+5906553,Atlantic Ocean,-46.1761,-49.3089,,2026-09-22,1875.73,Observed in snapshot,Oxygen; Salinity; Temperature
+5906554,Southern Ocean,-62.8231,-102.9874,,2026-09-23,1873.12,Observed in snapshot,Oxygen; Salinity; Temperature
+5906560,Atlantic Ocean,-44.5335,-39.9062,,2026-09-25,1875.74,Observed in snapshot,Oxygen; Salinity; Temperature
+5906562,Atlantic Ocean,-49.5417,9.2736,,2026-09-23,1973.88,Observed in snapshot,Oxygen; Salinity; Temperature
+5906563,Pacific Ocean,18.6961,-126.9903,,2026-09-20,1436.02,Observed in snapshot,Salinity; Temperature
+5906564,Pacific Ocean,7.9085,-170.4799,,2026-09-25,1484.75,Observed in snapshot,Oxygen; Salinity; Temperature
+5906566,Pacific Ocean,-23.1166,-169.4064,,2026-09-23,1435.42,Observed in snapshot,Oxygen; Salinity; Temperature
+5906568,Pacific Ocean,-32.155,-134.0268,,2026-09-25,1581.86,Observed in snapshot,Oxygen; Salinity; Temperature
+5906570,Pacific Ocean,-28.9214,-157.6927,,2026-09-22,1977.2,Observed in snapshot,Oxygen; Salinity; Temperature
+5906571,Pacific Ocean,-11.5648,-130.1195,,2026-09-26,1978.23,Observed in snapshot,Oxygen; Salinity; Temperature
+5906575,Pacific Ocean,-22.1561,-97.8443,,2026-09-26,1977.42,Observed in snapshot,Oxygen; Salinity; Temperature
+5906579,Pacific Ocean,-41.0273,-168.502,,2026-09-26,1679.34,Observed in snapshot,Oxygen; Salinity; Temperature
+5906581,Pacific Ocean,-57.812,-156.2543,,2026-09-26,1873.65,Observed in snapshot,Oxygen; Salinity; Temperature
+5906604,Pacific Ocean,9.752,-173.959,,2026-09-21,1994.36,Observed in snapshot,Salinity; Temperature
+5906608,Indian Ocean,15.794,133.624,,2026-09-20,3940.12,Observed in snapshot,Salinity; Temperature
+5906609,Indian Ocean,21.922,139.145,,2026-09-25,1993.61,Observed in snapshot,Oxygen; Salinity; Temperature
+5906610,Indian Ocean,19.225,134.146,,2026-09-25,1992.32,Observed in snapshot,Oxygen; Salinity; Temperature
+5906611,Pacific Ocean,47.62,-169.633,,2026-09-20,1991.13,Observed in snapshot,Oxygen; Salinity; Temperature
+5906612,Pacific Ocean,47.587,-164.678,,2026-09-24,1989.47,Observed in snapshot,Oxygen; Salinity; Temperature
+5906661,Indian Ocean,-22.755361557006836,112.05975341796875,,2026-09-26,1976.08,Observed in snapshot,Oxygen; Salinity; Temperature
+5906767,Pacific Ocean,0.86385,-150.87496,,2026-09-25,1987.5,Observed in snapshot,Oxygen; Salinity; Temperature
+5906882,Pacific Ocean,41.56518,-127.28635,,2026-09-21,1978.1,Observed in snapshot,Oxygen; Salinity; Temperature
+5906884,Pacific Ocean,45.6969,-128.9071,,2026-09-25,1976.63,Observed in snapshot,Oxygen; Salinity; Temperature
+5906885,Pacific Ocean,44.918,-127.1098,,2026-09-25,1788.09,Observed in snapshot,Oxygen; Salinity; Temperature
+5906995,Arctic Ocean,69.85979466666666,2.8270850000000003,,2026-09-26,1978.22,Observed in snapshot,Oxygen; Salinity; Temperature
+5906997,Atlantic Ocean,39.59036166666667,-10.840878333333333,,2026-09-20,1958.0,Observed in snapshot,Salinity; Temperature
+5907050,Indian Ocean,-31.6775,54.955,,2026-09-25,1680.51,Observed in snapshot,Oxygen; Salinity; Temperature
+5907064,Indian Ocean,-22.157868333333333,80.45886,,2026-09-23,1982.88,Observed in snapshot,Oxygen; Salinity; Temperature
+5907066,Atlantic Ocean,-34.71344333333333,13.905715,,2026-09-26,1988.65,Observed in snapshot,Oxygen; Salinity; Temperature
+5907068,Atlantic Ocean,-11.247763333333333,-78.43035666666667,,2026-09-26,1098.17,Observed in snapshot,Salinity; Temperature
+5907071,Atlantic Ocean,39.42722166666667,-47.61091,,2026-09-21,3916.03,Observed in snapshot,Oxygen; Salinity; Temperature
+5907072,Atlantic Ocean,46.224531666666664,-40.70413833333333,,2026-09-22,3913.2,Observed in snapshot,Oxygen; Salinity; Temperature
+5907086,Indian Ocean,4.707866666666667,85.10963,,2026-09-22,1970.61,Observed in snapshot,Oxygen; Salinity; Temperature
+5907088,Atlantic Ocean,38.00046666666667,17.038661666666666,,2026-09-24,1691.45,Observed in snapshot,Oxygen; Salinity; Temperature
+5907126,Atlantic Ocean,37.18805166666667,-71.74622333333333,,2026-09-24,3523.17,Observed in snapshot,Oxygen; Salinity; Temperature
+5907131,Atlantic Ocean,-14.413,-30.4341,,2026-09-22,1974.52,Observed in snapshot,Oxygen; Salinity; Temperature
+5907146,Atlantic Ocean,41.3395805,3.352802333333333,,2026-09-25,1006.16,Observed in snapshot,Oxygen; Salinity; Temperature
+5907147,Atlantic Ocean,43.6692235,7.607059166666666,,2026-09-23,523.9,Observed in snapshot,Oxygen; Salinity; Temperature
+5907148,Pacific Ocean,43.6391,-151.7261,,2026-09-22,1973.52,Observed in snapshot,Oxygen; Salinity; Temperature
+5907150,Indian Ocean,13.1568,144.6293,,2026-09-22,1186.76,Observed in snapshot,Oxygen; Salinity; Temperature
+5907154,Pacific Ocean,-9.4324,-170.7274,,2026-09-22,1978.68,Observed in snapshot,Oxygen; Temperature
+5907155,Pacific Ocean,22.4692,-164.0427,,2026-09-25,1287.72,Observed in snapshot,Oxygen; Salinity; Temperature
+5907156,Indian Ocean,-46.6341,134.1319,,2026-09-20,1875.01,Observed in snapshot,Oxygen; Salinity; Temperature
+5907157,Indian Ocean,-42.2891,95.7808,,2026-09-22,1876.28,Observed in snapshot,Oxygen; Salinity; Temperature
+5907158,Atlantic Ocean,-40.6702,3.4819,,2026-09-22,1877.0,Observed in snapshot,Oxygen; Salinity; Temperature
+5907159,Pacific Ocean,33.8022,-155.2612,,2026-09-20,1483.27,Observed in snapshot,Oxygen; Salinity; Temperature
+5907160,Pacific Ocean,31.5393,178.3941,,2026-09-22,1582.64,Observed in snapshot,Oxygen; Salinity; Temperature
+5907165,Pacific Ocean,19.3712,170.5408,,2026-09-21,1336.53,Observed in snapshot,Salinity; Temperature
+5907188,Atlantic Ocean,50.197266666666664,-42.23494,,2026-09-26,3943.6,Observed in snapshot,Salinity; Temperature
+5907189,Atlantic Ocean,40.47123,-46.13448,,2026-09-26,3901.73,Observed in snapshot,Salinity; Temperature
+5907194,Arctic Ocean,73.76648833333333,-4.4945,,2026-09-22,1964.52,Observed in snapshot,Salinity; Temperature
+5907213,Indian Ocean,34.807883333333336,26.910936666666668,,2026-09-23,2826.6,Observed in snapshot,Oxygen; Salinity; Temperature
+5907215,Pacific Ocean,14.459,162.484,,2026-09-23,1994.79,Observed in snapshot,Oxygen; Salinity; Temperature
+5907220,Atlantic Ocean,-8.479689598083496,5.690006732940674,,2026-09-23,1988.04,Observed in snapshot,Oxygen; Salinity; Temperature
+5907249,Pacific Ocean,-56.9652,149.554,,2026-09-26,980.97,Observed in snapshot,Oxygen; Salinity; Temperature
+5907250,Atlantic Ocean,-47.8317,-27.4585,,2026-09-22,1982.03,Observed in snapshot,Oxygen; Salinity; Temperature
+5907251,Southern Ocean,-90.0,0.0,,2026-09-22,1976.64,Observed in snapshot,Oxygen; Salinity; Temperature
+5907256,Atlantic Ocean,58.277946666666665,-39.28371333333333,,2026-09-23,3176.18,Observed in snapshot,Oxygen; Salinity; Temperature
+5907259,Atlantic Ocean,36.63026166666667,0.7773933333333333,,2026-09-26,2356.41,Observed in snapshot,Oxygen; Salinity; Temperature
+5907275,Atlantic Ocean,-41.04609333333333,14.390088333333333,,2026-09-20,1974.06,Observed in snapshot,Salinity; Temperature
+5907276,Atlantic Ocean,55.94036833333333,-11.694383333333333,,2026-09-26,1993.39,Observed in snapshot,Salinity; Temperature
+5907277,Atlantic Ocean,-34.06101533333333,12.477404833333333,,2026-09-22,1020.15,Observed in snapshot,Salinity; Temperature
+5907305,Atlantic Ocean,25.0357,-21.4235,,2026-09-26,981.27,Observed in snapshot,Oxygen; Salinity; Temperature
+5907306,Atlantic Ocean,-29.6636,-73.9831,,2026-09-20,994.36,Observed in snapshot,Oxygen; Salinity; Temperature
+5907321,Arctic Ocean,72.40266,2.038455,,2026-09-25,3067.46,Observed in snapshot,Oxygen; Salinity; Temperature
+5907323,Atlantic Ocean,57.41276931762695,-11.560799598693848,,2026-09-22,1966.49,Observed in snapshot,Salinity; Temperature
+6900793,Southern Ocean,-63.392723333333336,67.98563666666666,,2026-09-24,1945.3,Observed in snapshot,Temperature
+6902877,Atlantic Ocean,37.371475,4.690056666666667,,2026-09-23,1959.18,Observed in snapshot,Temperature
+6902959,Pacific Ocean,-28.70629,-83.76640333333333,,2026-09-24,1960.71,Observed in snapshot,Salinity; Temperature
+6902961,Pacific Ocean,-10.941683333333334,-87.53032833333333,,2026-09-26,1955.43,Observed in snapshot,Oxygen; Salinity; Temperature
+6902962,Pacific Ocean,-18.046655,-86.79650166666667,,2026-09-24,1955.6,Observed in snapshot,Oxygen; Temperature
+6903067,Atlantic Ocean,17.10576,-17.340625,,2026-09-25,1964.76,Observed in snapshot,Oxygen; Salinity; Temperature
+6903091,Atlantic Ocean,11.62979,-25.774555,,2026-09-25,1975.77,Observed in snapshot,Oxygen; Temperature
+6903274,Arctic Ocean,72.62842833333333,1.9844216666666665,,2026-09-25,2422.6,Observed in snapshot,Oxygen; Salinity; Temperature
+6903582,Arctic Ocean,70.10985333333333,13.39099,,2026-09-25,1966.69,Observed in snapshot,Oxygen; Salinity; Temperature
+6903822,Atlantic Ocean,41.699645,17.341736666666666,,2026-09-26,945.45,Observed in snapshot,Oxygen; Salinity; Temperature
+6903825,Atlantic Ocean,41.90876166666666,18.042291666666667,,2026-09-24,986.5,Observed in snapshot,Oxygen; Salinity; Temperature
+6903874,Atlantic Ocean,-0.21354666666666666,-3.8196916666666665,,2026-09-24,1959.35,Observed in snapshot,Oxygen; Salinity; Temperature
+6903878,Atlantic Ocean,-5.949521666666667,-27.15919,,2026-09-23,1940.32,Observed in snapshot,Oxygen; Salinity; Temperature
+6904118,Indian Ocean,-49.51647,105.9417,,2026-09-20,1969.59,Observed in snapshot,Oxygen; Salinity; Temperature
+6904186,Atlantic Ocean,-41.808765,-45.368361666666665,,2026-09-23,1952.85,Observed in snapshot,Oxygen; Salinity; Temperature
+6904187,Atlantic Ocean,-16.871078333333333,-35.95220333333333,,2026-09-24,1978.76,Observed in snapshot,Oxygen; Salinity; Temperature
+6904188,Atlantic Ocean,-11.696098333333333,-32.44673,,2026-09-20,1969.66,Observed in snapshot,Oxygen; Salinity; Temperature
+6904189,Atlantic Ocean,-3.302366666666667,-22.34203,,2026-09-20,1974.55,Observed in snapshot,Oxygen; Salinity; Temperature
+6904232,Atlantic Ocean,62.295428333333334,-35.004935,,2026-09-25,1948.99,Observed in snapshot,Oxygen; Salinity; Temperature
+6904233,Atlantic Ocean,55.957323333333335,-56.616958333333336,,2026-09-25,1955.0,Observed in snapshot,Oxygen; Salinity; Temperature
+6990503,Indian Ocean,2.778841,86.06357416666667,,2026-09-24,974.03,Observed in snapshot,Oxygen; Salinity; Temperature
+6990504,Indian Ocean,-1.9500966666666666,83.34597933333335,,2026-09-24,1956.28,Observed in snapshot,Oxygen; Salinity; Temperature
+6990514,Arabian Sea,15.1580155,63.19404866666667,,2026-09-24,1038.46,Observed in snapshot,Oxygen; Salinity; Temperature
+6990525,Pacific Ocean,7.47437,-92.86011,,2026-09-21,1990.8,Observed in snapshot,Oxygen; Salinity; Temperature
+6990526,Atlantic Ocean,58.972385,-50.787245,,2026-09-24,1971.88,Observed in snapshot,Salinity; Temperature
+6990528,Atlantic Ocean,42.762715,9.288398333333333,,2026-09-20,649.88,Observed in snapshot,Oxygen; Salinity; Temperature
+6990583,Indian Ocean,-57.1317,140.8736,,2026-09-20,1578.99,Observed in snapshot,Oxygen; Salinity; Temperature
+6990584,Pacific Ocean,47.4409,-168.4304,,2026-09-26,1972.14,Observed in snapshot,Oxygen; Salinity; Temperature
+6990585,Pacific Ocean,46.0176,-165.4798,,2026-09-20,1874.83,Observed in snapshot,Oxygen; Salinity; Temperature
+6990587,Pacific Ocean,-58.7333,-159.8121,,2026-09-23,1578.19,Observed in snapshot,Oxygen; Salinity; Temperature
+6990588,Indian Ocean,-40.1377,120.1167,,2026-09-25,1678.98,Observed in snapshot,Oxygen; Salinity; Temperature
+6990590,Pacific Ocean,21.633,-119.1348,,2026-09-26,1928.09,Observed in snapshot,Oxygen; Salinity; Temperature
+6990593,Indian Ocean,-20.496896666666668,102.96422666666666,,2026-09-25,1985.55,Observed in snapshot,Oxygen; Salinity; Temperature
+6990594,Indian Ocean,-31.038595,45.64666833333333,,2026-09-26,1969.49,Observed in snapshot,Oxygen; Salinity; Temperature
+6990595,Atlantic Ocean,-7.144771666666666,-11.034131666666667,,2026-09-20,1957.02,Observed in snapshot,Oxygen; Salinity; Temperature
+6990658,Atlantic Ocean,35.6046,17.522255,,2026-09-23,3939.98,Observed in snapshot,Oxygen; Salinity; Temperature
+6990660,Atlantic Ocean,53.53960166666667,-45.55347833333333,,2026-09-23,3830.61,Observed in snapshot,Oxygen; Salinity; Temperature
+6990668,Atlantic Ocean,58.700475833333336,-47.121945999999994,,2026-09-24,1954.65,Observed in snapshot,Oxygen; Salinity; Temperature
+6990671,Atlantic Ocean,-16.5908,-10.4661,,2026-09-22,987.09,Observed in snapshot,Oxygen; Salinity; Temperature
+6990679,Indian Ocean,-12.818571666666667,69.41963,,2026-09-22,1939.96,Observed in snapshot,Salinity; Temperature
+6990684,Atlantic Ocean,40.03834483333333,10.817589666666667,,2026-09-25,1003.33,Observed in snapshot,Oxygen; Salinity; Temperature
+6990685,Atlantic Ocean,41.48555416666667,7.129760000000001,,2026-09-26,1002.59,Observed in snapshot,Oxygen; Salinity; Temperature
+6990686,Atlantic Ocean,40.73833233333333,2.0480423333333335,,2026-09-24,1000.12,Observed in snapshot,Oxygen; Salinity; Temperature
+6990687,Atlantic Ocean,30.4576,-76.4115,,2026-09-26,1926.07,Observed in snapshot,Oxygen; Salinity; Temperature
+6990688,Pacific Ocean,28.691,151.344,,2026-09-20,1976.25,Observed in snapshot,Oxygen; Salinity; Temperature
+6990690,Pacific Ocean,36.557,-130.4477,,2026-09-25,1285.08,Observed in snapshot,Oxygen; Temperature
+6990693,Indian Ocean,-39.7509,128.2584,,2026-09-24,1876.62,Observed in snapshot,Oxygen; Salinity; Temperature
+6990694,Indian Ocean,-52.4726,36.8344,,2026-09-22,1973.25,Observed in snapshot,Oxygen; Salinity; Temperature
+6990695,Indian Ocean,35.3507,142.3808,,2026-09-22,1778.06,Observed in snapshot,Oxygen; Salinity; Temperature
+6990696,Pacific Ocean,38.2375,-168.7749,,2026-09-24,1876.91,Observed in snapshot,Oxygen; Salinity; Temperature
+6990698,Pacific Ocean,-25.1271,-154.2321,,2026-09-24,1976.54,Observed in snapshot,Salinity; Temperature
+6990700,Arabian Sea,22.812063166666668,60.36801216666666,,2026-09-24,1978.74,Observed in snapshot,Salinity; Temperature
+6990703,Atlantic Ocean,-39.10474833333333,7.236351666666667,,2026-09-25,1996.04,Observed in snapshot,Salinity; Temperature
+6990707,Atlantic Ocean,55.152921666666664,16.00733,,2026-09-26,84.71,Observed in snapshot,Salinity; Temperature
+6990720,Atlantic Ocean,-21.107946666666667,-76.63857333333333,,2026-09-24,1988.92,Observed in snapshot,Salinity; Temperature
+6990727,Atlantic Ocean,6.280648333333334,-16.175281666666667,,2026-09-21,1959.65,Observed in snapshot,Oxygen; Salinity; Temperature
+6999992,Atlantic Ocean,16.7744,-68.0125,,2026-09-22,1979.01,Observed in snapshot,Oxygen; Salinity; Temperature
+6999997,Atlantic Ocean,34.9126,-69.3486,,2026-09-22,1952.52,Observed in snapshot,Oxygen; Salinity; Temperature
+7900885,Pacific Ocean,45.456,157.414,,2026-09-25,1980.77,Observed in snapshot,Oxygen; Salinity; Temperature
+7900887,Pacific Ocean,39.649,157.382,,2026-09-25,1992.56,Observed in snapshot,Oxygen; Salinity; Temperature
+7900888,Pacific Ocean,37.907,167.6,,2026-09-24,1991.02,Observed in snapshot,Oxygen; Salinity; Temperature
+7900889,Pacific Ocean,37.547,156.25,,2026-09-24,1990.94,Observed in snapshot,Oxygen; Salinity; Temperature
+7900890,Pacific Ocean,47.723,167.169,,2026-09-22,3942.45,Observed in snapshot,Oxygen; Salinity; Temperature
+7900943,Southern Ocean,-61.294635666666665,129.34019666666666,,2026-09-25,1959.25,Observed in snapshot,Oxygen; Salinity; Temperature
+7901009,Pacific Ocean,26.1135,-87.741,,2026-09-23,1975.75,Observed in snapshot,Oxygen; Temperature
+7901023,Indian Ocean,3.466781,55.88274450000001,,2026-09-24,1994.19,Observed in snapshot,Oxygen; Temperature
+7901026,Atlantic Ocean,27.97961,-16.19497,,2026-09-24,2018.97,Observed in snapshot,Oxygen; Salinity; Temperature
+7901027,Atlantic Ocean,45.071423333333335,-25.225901666666665,,2026-09-20,1960.16,Observed in snapshot,Salinity; Temperature
+7901065,Indian Ocean,42.96229666666667,39.62945,,2026-09-21,1467.83,Observed in snapshot,Salinity; Temperature
+7901086,Atlantic Ocean,-31.372246666666666,-72.289475,,2026-09-21,1968.39,Observed in snapshot,Salinity; Temperature
+7901095,Indian Ocean,1.1258,126.8598,,2026-09-23,1979.37,Observed in snapshot,Oxygen; Salinity; Temperature
+7901098,Pacific Ocean,5.2249,-164.5363,,2026-09-24,1978.77,Observed in snapshot,Oxygen; Salinity; Temperature
+7901102,Pacific Ocean,-54.8985,-139.7543,,2026-09-25,1974.22,Observed in snapshot,Oxygen; Salinity; Temperature
+7901103,Atlantic Ocean,-50.2051,-15.7469,,2026-09-23,1924.24,Observed in snapshot,Oxygen; Salinity; Temperature
+7901106,Pacific Ocean,21.9069,-156.8694,,2026-09-22,1681.72,Observed in snapshot,Oxygen; Salinity; Temperature
+7901109,Pacific Ocean,11.8384,-94.1085,,2026-09-20,1929.5,Observed in snapshot,Oxygen; Salinity; Temperature
+7901111,Atlantic Ocean,-30.8094,-72.4785,,2026-09-24,1976.15,Observed in snapshot,Oxygen; Salinity; Temperature
+7901112,Indian Ocean,-26.269543333333335,76.60282833333333,,2026-09-26,1970.81,Observed in snapshot,Oxygen; Salinity; Temperature
+7901124,Arctic Ocean,73.32797533333334,-66.84022316666666,,2026-09-23,980.72,Observed in snapshot,Salinity; Temperature
+7901133,Atlantic Ocean,33.79885716666667,-9.087047666666667,,2026-09-26,1319.32,Observed in snapshot,Oxygen; Salinity; Temperature
+7902100,Atlantic Ocean,-48.8212,-18.6521,,2026-09-23,1481.59,Observed in snapshot,Oxygen; Salinity; Temperature
+7902101,Pacific Ocean,0.2448,-88.2394,,2026-09-26,1977.39,Observed in snapshot,Oxygen; Salinity; Temperature
+7902105,Pacific Ocean,37.2624,-159.5425,,2026-09-23,1679.52,Observed in snapshot,Oxygen; Salinity; Temperature
+7902106,Pacific Ocean,39.7914,-171.696,,2026-09-25,1680.59,Observed in snapshot,Oxygen; Salinity; Temperature
+7902108,Pacific Ocean,23.2317,161.9031,,2026-09-24,1977.33,Observed in snapshot,Oxygen; Salinity; Temperature
+7902111,Pacific Ocean,40.8309,-138.0038,,2026-09-23,1971.97,Observed in snapshot,Oxygen; Salinity; Temperature
+7902113,Atlantic Ocean,-35.4705,-73.9787,,2026-09-22,1974.96,Observed in snapshot,Oxygen; Salinity; Temperature
+7902114,Pacific Ocean,-47.467,-80.1169,,2026-09-22,1973.35,Observed in snapshot,Oxygen; Salinity; Temperature
+7902115,Atlantic Ocean,-55.9017,-40.718,,2026-09-25,1974.66,Observed in snapshot,Oxygen; Salinity; Temperature
+7902116,Indian Ocean,27.8691,141.1864,,2026-09-21,1976.89,Observed in snapshot,Oxygen; Salinity; Temperature
+7902123,Indian Ocean,-25.7818,38.6576,,2026-09-21,1975.38,Observed in snapshot,Salinity; Temperature
+7902124,Atlantic Ocean,-41.1122,15.6097,,2026-09-23,1874.81,Observed in snapshot,Oxygen; Salinity; Temperature
+7902126,Indian Ocean,-24.9898,39.551,,2026-09-22,1779.39,Observed in snapshot,Oxygen; Salinity; Temperature
+7902127,Indian Ocean,-24.8365,62.6307,,2026-09-25,1976.87,Observed in snapshot,Oxygen; Salinity; Temperature
+7902128,Indian Ocean,-20.8982,61.4414,,2026-09-20,1879.01,Observed in snapshot,Oxygen; Salinity; Temperature
+7902129,Indian Ocean,-22.8009,70.8826,,2026-09-20,1977.5,Observed in snapshot,Oxygen; Salinity; Temperature
+7902130,Indian Ocean,-24.6752,76.4414,,2026-09-23,1976.36,Observed in snapshot,Oxygen; Salinity; Temperature
+7902132,Indian Ocean,-17.4061,105.2884,,2026-09-21,1880.0,Observed in snapshot,Oxygen; Salinity; Temperature
+7902134,Pacific Ocean,-43.1407,-92.9581,,2026-09-22,1973.96,Observed in snapshot,Oxygen; Salinity; Temperature
+7902136,Pacific Ocean,3.7216,-136.8611,,2026-09-23,1977.99,Observed in snapshot,Oxygen; Salinity; Temperature
+7902137,Pacific Ocean,-50.8791,-92.2339,,2026-09-20,1972.91,Observed in snapshot,Oxygen; Temperature
+7902139,Indian Ocean,-59.1803,25.9663,,2026-09-25,1971.29,Observed in snapshot,Oxygen; Temperature
+7902140,Pacific Ocean,-44.3166,-122.0334,,2026-09-25,1974.0,Observed in snapshot,Oxygen; Salinity; Temperature
+7902141,Indian Ocean,-46.6921,91.6348,,2026-09-20,1971.93,Observed in snapshot,Salinity; Temperature
+7902148,Indian Ocean,-37.3445,130.0435,,2026-09-25,1974.12,Observed in snapshot,Oxygen; Salinity; Temperature
+7902150,Indian Ocean,-42.3288,132.0996,,2026-09-20,1973.9,Observed in snapshot,Oxygen; Salinity; Temperature
+7902153,Pacific Ocean,-49.9533,178.1392,,2026-09-20,1576.02,Observed in snapshot,Oxygen; Salinity; Temperature
+7902154,Pacific Ocean,-55.4303,-144.9494,,2026-09-20,1971.46,Observed in snapshot,Oxygen; Salinity; Temperature
+7902155,Southern Ocean,-61.9718,173.2298,,2026-09-25,1970.8,Observed in snapshot,Oxygen; Salinity; Temperature
+7902158,Atlantic Ocean,-32.7281,10.4657,,2026-09-20,1975.32,Observed in snapshot,Oxygen; Salinity; Temperature
+7902163,Atlantic Ocean,-57.3727,-63.4768,,2026-09-23,1971.45,Observed in snapshot,Oxygen; Temperature
+7902164,Atlantic Ocean,-55.9237,-44.2153,,2026-09-22,1972.42,Observed in snapshot,Oxygen; Salinity; Temperature
+7902165,Atlantic Ocean,-58.2325,-70.9284,,2026-09-23,1972.08,Observed in snapshot,Oxygen; Salinity; Temperature
+7902167,Atlantic Ocean,-54.2777,-54.7212,,2026-09-20,1971.82,Observed in snapshot,Oxygen; Salinity; Temperature
+7902168,Atlantic Ocean,-45.8623,-54.5231,,2026-09-25,1974.42,Observed in snapshot,Oxygen; Salinity; Temperature
+7902178,Indian Ocean,-47.4810065,47.33887,,2026-09-22,1966.8,Observed in snapshot,Oxygen; Salinity; Temperature
+7902179,Indian Ocean,-39.23761533333333,50.78891816666666,,2026-09-21,1952.86,Observed in snapshot,Oxygen; Salinity; Temperature
+7902190,Southern Ocean,-90.0,0.0,,2026-09-24,1965.29,Observed in snapshot,Salinity; Temperature
+7902194,Atlantic Ocean,54.771838333333335,15.31216,,2026-09-26,65.79,Observed in snapshot,Salinity; Temperature
+7902199,Pacific Ocean,39.3138,-124.2374,,2026-09-25,1188.33,Observed in snapshot,Oxygen; Salinity; Temperature
+7902200,Arabian Sea,5.92447,69.721153,,2026-09-21,1976.94,Observed in snapshot,Salinity; Temperature
+7902203,Atlantic Ocean,63.212138333333336,-19.089883333333333,,2026-09-24,968.17,Observed in snapshot,Salinity; Temperature
+7902219,Atlantic Ocean,-0.9065533333333333,1.1419183333333334,,2026-09-25,2010.77,Observed in snapshot,Oxygen; Salinity; Temperature
+7902226,Atlantic Ocean,23.8108,-58.085,,2026-09-25,987.64,Observed in snapshot,Oxygen; Salinity; Temperature
+7902227,Atlantic Ocean,-30.3531,-2.1129,,2026-09-20,1979.1,Observed in snapshot,Oxygen; Salinity; Temperature
+7902250,Indian Ocean,-0.98933,90.55271166666667,,2026-09-25,1947.75,Observed in snapshot,Salinity; Temperature
+7902260,Atlantic Ocean,37.808078333333334,15.906873333333332,,2026-09-26,985.44,Observed in snapshot,Oxygen; Salinity; Temperature
+7902264,Pacific Ocean,60.2485,171.7626,,2026-09-24,1973.84,Observed in snapshot,Oxygen; Salinity; Temperature
+7902265,Pacific Ocean,-0.273,-172.5092,,2026-09-26,1928.86,Observed in snapshot,Oxygen; Salinity; Temperature
+7902266,Pacific Ocean,26.6844,-162.9543,,2026-09-25,1287.22,Observed in snapshot,Oxygen; Salinity; Temperature
+7902268,Indian Ocean,-35.7798,67.9674,,2026-09-25,1876.94,Observed in snapshot,Oxygen; Temperature
+7902269,Pacific Ocean,35.2191,-159.1516,,2026-09-21,1483.39,Observed in snapshot,Oxygen; Salinity; Temperature
+7902270,Pacific Ocean,32.1893,-131.7038,,2026-09-25,1779.5,Observed in snapshot,Oxygen; Salinity; Temperature
+7902277,Atlantic Ocean,-24.6051,-5.2826,,2026-09-20,2035.86,Observed in snapshot,Oxygen; Salinity; Temperature
+7902280,Atlantic Ocean,41.767175333333334,5.499431666666667,,2026-09-26,1982.58,Observed in snapshot,Oxygen; Salinity; Temperature
+7902293,Atlantic Ocean,-24.11558,-72.09789333333333,,2026-09-21,1968.55,Observed in snapshot,Salinity; Temperature
+7902311,Atlantic Ocean,2.1209,-8.5407,,2026-09-22,985.83,Observed in snapshot,Oxygen; Salinity; Temperature
+7902327,Pacific Ocean,25.7421,-94.8003,,2026-09-20,1780.25,Observed in snapshot,Oxygen; Salinity; Temperature
+7902330,Pacific Ocean,23.143,164.315,,2026-09-23,1996.98,Observed in snapshot,Oxygen; Salinity; Temperature
+7902357,Pacific Ocean,16.453,155.9008,,2026-09-24,1780.48,Observed in snapshot,Salinity; Temperature
+7902380,Indian Ocean,-58.1741,77.191,,2026-09-25,1972.77,Observed in snapshot,Oxygen; Salinity; Temperature
+7902381,Atlantic Ocean,-52.0151,-19.1911,,2026-09-21,1961.92,Observed in snapshot,Oxygen; Salinity; Temperature
+7902385,Arabian Sea,16.490761,67.020012,,2026-09-20,1976.16,Observed in snapshot,Salinity; Temperature
+7902386,Indian Ocean,35.94459833333333,30.771293333333332,,2026-09-23,2533.86,Observed in snapshot,Salinity; Temperature
+7902387,Indian Ocean,33.891472,32.58923166666667,,2026-09-23,1872.61,Observed in snapshot,Oxygen; Salinity; Temperature
+7902388,Pacific Ocean,7.774029999999999,-88.893792,,2026-09-24,1982.41,Observed in snapshot,Oxygen; Salinity; Temperature
+7902389,Atlantic Ocean,53.837338333333335,-45.05558,,2026-09-20,3625.13,Observed in snapshot,Oxygen; Salinity; Temperature
+7902418,Atlantic Ocean,55.56791,-37.77818166666667,,2026-09-21,2790.9,Observed in snapshot,Oxygen; Salinity; Temperature
+7902424,Pacific Ocean,8.88924,-176.82793,,2026-09-22,2004.2,Observed in snapshot,Oxygen; Salinity; Temperature
+7902460,Atlantic Ocean,55.48440066666667,16.19338683333333,,2026-09-26,73.91,Observed in snapshot,Oxygen; Salinity; Temperature

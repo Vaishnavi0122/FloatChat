@@ -1,0 +1,28 @@
+{
+  "dataset_name": "Global Argo GDAC profile snapshot via Argovis API",
+  "dataset_type": "observed Argo profiles",
+  "retrieved_at_utc": "2026-10-08T06:17:39.622891+00:00",
+  "api_endpoint": "https://argovis-api.colorado.edu/argo",
+  "query": {
+    "startDate": "2026-09-20T00:00:00Z",
+    "endDate": "2026-09-27T00:00:00Z",
+    "box": "[[-180,-90],[180,90]]",
+    "data": "temperature,salinity,pressure,doxy,temperature_argoqc,salinity_argoqc,pressure_argoqc,doxy_argoqc"
+  },
+  "profile_count": 788,
+  "float_count": 642,
+  "good_pressure_level_count": 678625,
+  "good_oxygen_level_count": 191911,
+  "quality_policy": "Rows require pressure_argoqc=1; measurements are used in analysis only when their corresponding *_argoqc flag equals 1.",
+  "parameter_units": {
+    "temperature": "degree_Celsius",
+    "salinity": "psu",
+    "pressure": "decibar",
+    "doxy": "micromole/kg"
+  },
+  "depth_method": "Approximate depth (m) derived from pressure using the UNESCO latitude correction; pressure dbar is retained.",
+  "citation": "Argo (2000). Argo float data and metadata from Global Data Assembly Centre (Argo GDAC). SEANOE. https://doi.org/10.17882/42182",
+  "acknowledgement": "These data were collected and made freely available by the International Argo Program and the national programs that contribute to it (https://argo.ucsd.edu, https://www.ocean-ops.org). The Argo Program is part of the Global Ocean Observing System.",
+  "coverage": "Global bounds across the Atlantic, Pacific, Indian, Southern, and Arctic oceans, subject to available Argo profiles in the selected time window.",
+  "note": "A bounded global snapshot, not a live feed. Profile-level source URLs are preserved in observations.csv and the raw API response is archived in argo_profiles.json."
+}
