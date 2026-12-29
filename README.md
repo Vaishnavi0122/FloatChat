@@ -517,6 +517,4 @@ We also acknowledge Argovis, Copernicus Marine Service and NOAA/AOML Global Drif
 
 ---
 
-## 17. License
 
-Add the appropriate project license before distributing or publishing FloatChat for reuse.
